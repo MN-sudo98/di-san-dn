@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1E4D3B">
+  <meta name="description" content="Hồ sơ di sản số quét từ thẻ NFC – dự án STEM Di sản số và văn hóa số, học sinh lớp 10.">
+  <title>Di sản số và văn hóa số | Đồng Nai</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230a4a50'/%3E%3Cpath d='M8 30q12-3 18-12l6-6 6 6q6 9 18 12l-3 4q-9-2-15-9l-6-6-6 6q-6 7-15 9z' fill='%23e4c777'/%3E%3Crect x='20' y='36' width='24' height='14' fill='%23e4c777'/%3E%3C/svg%3E">
+
+  <!-- Font tải khi có mạng; offline sẽ tự dùng font hệ thống (xem font-family trong style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" media="print" onload="this.media='all'"
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:wght@600;700&display=swap">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:wght@600;700&display=swap"></noscript>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-default-id="nui-ba-ra">
+  <a class="skip-link" href="#main">Bỏ qua, tới nội dung chính</a>
+
+  <div class="app" id="app">
+
+    <!-- ===== HERO (JS điền dữ liệu) ===== -->
+    <header class="hero" id="hero">
+      <div class="hero__inner">
+        <p class="hero__eyebrow">Di sản số và văn hóa số</p>
+        <h1 class="hero__title" id="heroTitle">Đang tải hồ sơ di tích…</h1>
+      </div>
+    </header>
+
+    <!-- ===== ĐỊNH DANH HÀNH CHÍNH 3 MỐC ===== -->
+    <section class="admin-wrap" id="admin" aria-label="Định danh hành chính" hidden></section>
+
+    <!-- ===== TAB / BOTTOM NAV ===== -->
+    <nav class="tabs" id="tabs" role="tablist" aria-label="Các phân khu nội dung" hidden></nav>
+
+    <!-- ===== NỘI DUNG ===== -->
+    <main class="main" id="main" tabindex="-1">
+      <div class="state state--loading" id="stateLoading" role="status">
+        <span class="spinner" aria-hidden="true"></span>
+        <p>Đang tải dữ liệu di sản…</p>
+      </div>
+      <div class="state state--error" id="stateError" role="alert" hidden></div>
+      <noscript><p class="state state--error">Trang cần bật JavaScript để hiển thị hồ sơ di sản.</p></noscript>
+    </main>
+
+    <footer class="footer" id="footer" hidden></footer>
+  </div>
+
+  <!-- Modal dùng chung (căn cứ pháp lý, giá trị di sản…) -->
+  <dialog class="dlg" id="modal" aria-labelledby="modalTitle">
+    <div class="dlg__box">
+      <button type="button" class="dlg__close" data-action="close-dialog" aria-label="Đóng">✕</button>
+      <p class="dlg__kicker" id="modalKicker"></p>
+      <h2 class="dlg__title" id="modalTitle"></h2>
+      <div class="dlg__body" id="modalBody"></div>
+    </div>
+  </dialog>
+
+  <!-- Lightbox ảnh -->
+  <dialog class="dlg dlg--light" id="lightbox" aria-label="Xem ảnh phóng to">
+    <div class="dlg__box">
+      <button type="button" class="dlg__close" data-action="close-dialog" aria-label="Đóng">✕</button>
+      <figure class="lb">
+        <div class="lb__stage">
+          <button type="button" class="lb__nav lb__nav--prev" data-action="lb-prev" aria-label="Ảnh trước">‹</button>
+          <button type="button" class="lb__nav lb__nav--next" data-action="lb-next" aria-label="Ảnh sau">›</button>
+        </div>
+        <figcaption id="lbCap"></figcaption>
+      </figure>
+    </div>
+  </dialog>
+
+  <!-- Huy hiệu hoàn thành -->
+  <dialog class="dlg dlg--badge" id="badgeDlg" aria-labelledby="badgeTitle">
+    <div class="dlg__box">
+      <button type="button" class="dlg__close" data-action="close-dialog" aria-label="Đóng">✕</button>
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+      <div id="badgeBody"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Dữ liệu nhúng sẵn: chỉ dùng khi fetch() không chạy được (mở trực tiếp file:///) -->
+  <script src="data/fallback-van-mieu-tran-bien.js"></script>
+  <script src="data/fallback-mo-tap-the-3000-nguoi.js"></script>
+  <script src="data/fallback-nui-ba-ra.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

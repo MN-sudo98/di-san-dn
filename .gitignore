@@ -1,0 +1,9 @@
+# Dữ liệu phân tích & công cụ nội bộ (không cần đưa lên GitHub Pages)
+graphify-out/
+tools/
+.claude/
+*.docx
+
+# File hệ điều hành
+.DS_Store
+Thumbs.db
