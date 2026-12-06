@@ -249,7 +249,274 @@
   function isChuaChan() { return state.id === 'nui-chua-chan'; }
   function isHoTriAn() { return state.id === 'ho-tri-an'; }
   function isTanHiep() { return state.id === 'nha-lao-tan-hiep'; }
-  function badgeName() { return isMountain() ? 'Người chinh phục Di sản Núi Bà Rá' : CONFIG.BADGE_NAME; }
+
+  /* ---------------------------------------------------------------
+     5A. HỆ THỐNG HUY HIỆU RIÊNG CHO TỪNG TRANG DI SẢN
+     --------------------------------------------------------------- */
+  var BADGES = {
+    'tran-bien-heritage-v2': {
+      name: 'Sứ giả Văn hiến Trấn Biên',
+      motto: 'Tôn sư trọng đạo · Văn hiến phương Nam (1715)',
+      kicker: 'Chúc mừng em!',
+      cta: 'Tuyệt vời!',
+      palette: { rim1: '#f5e1a4', rim2: '#c9973f', rim3: '#8a5e18', bg1: '#1a9490', bg2: '#073c41', rib1: '#117a7c', rib2: '#06383d', accent: '#f5e1a4', sub: '#9c2f1f' },
+      confetti: ['#c49a3a', '#117a7c', '#e4c777', '#9c2f1f', '#1a9490'],
+      art:
+        '<circle cx="100" cy="52" r="5" fill="#f5e1a4"/>' +
+        '<path d="M56 76q18-4 28-14l16-10 16 10q10 10 28 14l-5 5q-14-3-24-11l-15-9-15 9q-10 8-24 11z" fill="#f5e1a4"/>' +
+        '<path d="M50 93q20-4 32-13l18-10 18 10q12 9 32 13l-6 5q-16-3-28-10l-16-9-16 9q-12 7-28 10z" fill="#f5e1a4"/>' +
+        '<rect x="74" y="96" width="52" height="28" rx="2" fill="#f5e1a4"/>' +
+        '<rect x="81" y="102" width="6" height="22" fill="#0a4a50"/>' +
+        '<rect x="113" y="102" width="6" height="22" fill="#0a4a50"/>' +
+        '<path d="M93 124v-15a7 7 0 0 1 14 0v15z" fill="#0a4a50"/>' +
+        '<rect x="66" y="124" width="68" height="5" rx="2.5" fill="#e4c777"/>' +
+        '<path d="M82 133h36" stroke="#f5e1a4" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>',
+      mini:
+        '<path d="M10 31q11-3 17-10l5-5 5 5q6 7 17 10l-3 4q-9-2-14-8l-5-5-5 5q-5 6-14 8z" fill="#f5e1a4"/>' +
+        '<rect x="20" y="36" width="24" height="14" rx="1.5" fill="#f5e1a4"/>' +
+        '<path d="M29 50v-8a3 3 0 0 1 6 0v8z" fill="#073c41"/>'
+    },
+    'can-cu-ta-thiet': {
+      name: 'Chiến sĩ Ký ức Căn cứ Tà Thiết',
+      motto: 'Bộ Chỉ huy Miền · Rừng xanh quyết thắng',
+      kicker: 'Chúc mừng em!',
+      cta: 'Tuyệt vời!',
+      frame: 'octagon',
+      palette: { rim1: '#ebd392', rim2: '#b58938', rim3: '#6e4d12', bg1: '#38523c', bg2: '#17291c', rib1: '#9b2226', rib2: '#5f1518', accent: '#f0d78c', sub: '#9b2226' },
+      confetti: ['#b58938', '#38523c', '#e0c681', '#9b2226', '#496a4d'],
+      art:
+        '<path d="M52 90h96M100 42v96" stroke="#e0c681" stroke-opacity=".18" stroke-width="1"/>' +
+        '<circle cx="100" cy="70" r="22" fill="#9b2226" stroke="#f0d78c" stroke-width="2.5"/>' +
+        '<path d="M100 54l4.4 10.6 11.4.9-8.7 7.4 2.7 11.1L100 78l-9.8 6 2.7-11.1-8.7-7.4 11.4-.9z" fill="#f5e1a4"/>' +
+        '<path d="M62 114l38-18 38 18-6 4-32-15-32 15z" fill="#f0d78c"/>' +
+        '<path d="M74 114v12h52v-12" fill="none" stroke="#f0d78c" stroke-width="3" stroke-linejoin="round"/>' +
+        '<path d="M54 98c4 14 14 26 28 31M146 98c-4 14-14 26-28 31" fill="none" stroke="#e0c681" stroke-width="2.6" stroke-linecap="round"/>',
+      mini:
+        '<circle cx="32" cy="25" r="11" fill="#9b2226" stroke="#f0d78c" stroke-width="1.8"/>' +
+        '<path d="M32 17l2.2 5.2 5.6.5-4.3 3.6 1.3 5.5L32 29l-4.8 2.8 1.3-5.5-4.3-3.6 5.6-.5z" fill="#f5e1a4"/>' +
+        '<path d="M14 45l18-9 18 9-3 3-15-7-15 7z" fill="#f0d78c"/>'
+    },
+    'mo-tap-the-3000-nguoi': {
+      name: 'Ghi nhớ lịch sử – Trân trọng hòa bình',
+      motto: 'Tưởng niệm đồng bào · An Lộc – Bình Long (1972)',
+      kicker: 'Tri ân & Tưởng niệm',
+      cta: 'Đóng',
+      solemn: true,
+      palette: { rim1: '#e3cfa6', rim2: '#b08946', rim3: '#6b5227', bg1: '#454c54', bg2: '#24292d', rib1: '#454c54', rib2: '#24292d', accent: '#f6f5f0', sub: '#d4bd8e' },
+      confetti: [],
+      art:
+        '<path d="M100 54c5 8 7 14 0 21-7-7-5-13 0-21z" fill="#f5e1a4"/>' +
+        '<path d="M100 60c2.6 4.4 3.4 7.6 0 11.4-3.4-3.8-2.6-7 0-11.4z" fill="#fffdf6"/>' +
+        '<path d="M100 84c-8 10-12 20-8 29h16c4-9 0-19-8-29z" fill="#f6f5f0"/>' +
+        '<path d="M92 113c-14-3-24-11-27-23 11 2 20 8 25 18z" fill="#e9ddc4"/>' +
+        '<path d="M108 113c14-3 24-11 27-23-11 2-20 8-25 18z" fill="#e9ddc4"/>' +
+        '<path d="M84 114c-11 2-21-1-28-8 9-3 18-1 26 4z" fill="#d4bd8e"/>' +
+        '<path d="M116 114c11 2 21-1 28-8-9-3-18-1-26 4z" fill="#d4bd8e"/>' +
+        '<path d="M70 124q30 8 60 0" fill="none" stroke="#d4bd8e" stroke-width="2.4" stroke-linecap="round"/>',
+      mini:
+        '<path d="M32 14c3 4.5 4 8 0 12-4-4-3-7.5 0-12z" fill="#f5e1a4"/>' +
+        '<path d="M32 29c-4.5 6-6.5 11.5-4.5 17h9c2-5.5 0-11-4.5-17z" fill="#f6f5f0"/>' +
+        '<path d="M27 46c-8-1.5-13.5-6-15-13 6 1 11.5 4.5 14.5 10.5zM37 46c8-1.5 13.5-6 15-13-6 1-11.5 4.5-14.5 10.5z" fill="#d4bd8e"/>'
+    },
+    'nui-ba-ra': {
+      name: 'Người chinh phục Di sản Núi Bà Rá',
+      motto: 'Bơnom Brah · 1.767 bậc đá lên đỉnh 736 m',
+      kicker: 'Chúc mừng em!',
+      cta: 'Tuyệt vời!',
+      palette: { rim1: '#ebd29f', rim2: '#c58f36', rim3: '#7e571c', bg1: '#2d6a4f', bg2: '#15382a', rib1: '#2d6a4f', rib2: '#15382a', accent: '#f4dfad', sub: '#9e2a2b' },
+      confetti: ['#c58f36', '#2d6a4f', '#dfc492', '#9e2a2b', '#1e4d3b'],
+      art:
+        '<circle cx="122" cy="64" r="13" fill="#f4dfad" opacity=".92"/>' +
+        '<path d="M98 46v22M94 52h8M95 58h6" stroke="#f4dfad" stroke-width="2.2" stroke-linecap="round"/>' +
+        '<circle cx="98" cy="45" r="2.6" fill="#f4dfad"/>' +
+        '<path d="M48 122l34-44 16 14 22-26 32 56z" fill="#173c2e" opacity=".55"/>' +
+        '<path d="M46 124l28-38 24-22 24 26 32 34z" fill="#e9d29f"/>' +
+        '<path d="M74 124l12-10-6-8 14-10-4-8 10-9" fill="none" stroke="#1e4d3b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>' +
+        '<path d="M56 130q44 8 88 0" fill="none" stroke="#f4dfad" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>',
+      mini:
+        '<circle cx="43" cy="20" r="5" fill="#f4dfad"/>' +
+        '<path d="M31 12v10M29 16h4" stroke="#f4dfad" stroke-width="1.8" stroke-linecap="round"/>' +
+        '<path d="M10 47l14-18 8-8 10 12 12 14z" fill="#e9d29f"/>' +
+        '<path d="M24 47l6-5-3-4 6-5" fill="none" stroke="#15382a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'
+    },
+    'nui-chua-chan': {
+      name: 'Hành hương Đệ nhị Thiên sơn',
+      motto: 'Núi Chứa Chan · Chùa Bửu Quang & Cây Đa ba gốc',
+      kicker: 'Chúc mừng em!',
+      cta: 'Tuyệt vời!',
+      palette: { rim1: '#f5dfa8', rim2: '#c98e2b', rim3: '#7d5515', bg1: '#2d5a7b', bg2: '#132a3a', rib1: '#254d69', rib2: '#112634', accent: '#f5dfa8', sub: '#e6b85c' },
+      confetti: ['#c98e2b', '#2d5a7b', '#f2d8a0', '#46789a', '#8a4a36'],
+      art:
+        '<circle cx="100" cy="56" r="12" fill="#f5dfa8" opacity=".9"/>' +
+        '<path d="M48 118l24-30 14 10 14-24 14 24 14-10 24 30z" fill="#e6c88a"/>' +
+        '<path d="M84 96q8-2 16-8 8 6 16 8l-3 3q-6-1-13-6-7 5-13 6z" fill="#173244"/>' +
+        '<rect x="92" y="99" width="16" height="10" rx="1" fill="#173244"/>' +
+        '<path d="M54 114h22c4 0 6-4 10-4s6 4 10 4h14M104 125h20c4 0 5-3.5 9-3.5s5 3.5 9 3.5h8" fill="none" stroke="#f5dfa8" stroke-width="3" stroke-linecap="round"/>' +
+        '<path d="M60 72h14c3 0 4-3 7-3s4 3 7 3h6M114 72h14c3 0 4-3 7-3s4 3 7 3h4" fill="none" stroke="#f5dfa8" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>',
+      mini:
+        '<circle cx="32" cy="18" r="5" fill="#f5dfa8"/>' +
+        '<path d="M10 45l11-14 6 4 5-11 5 11 6-4 11 14z" fill="#e6c88a"/>' +
+        '<path d="M14 48h16c3 0 4-3 7-3s4 3 7 3h8" fill="none" stroke="#f5dfa8" stroke-width="2.2" stroke-linecap="round"/>'
+    },
+    'vuon-quoc-gia-bu-gia-map': {
+      name: 'Người giữ rừng xanh Bù Gia Mập',
+      motto: 'Bảo tồn đa dạng sinh học · Rừng nguyên sinh',
+      kicker: 'Chúc mừng em!',
+      cta: 'Tuyệt vời!',
+      palette: { rim1: '#ecd29e', rim2: '#c88a2e', rim3: '#744c18', bg1: '#1f6b48', bg2: '#0d3022', rib1: '#1f6b48', rib2: '#0d3022', accent: '#f0dfbc', sub: '#2a7b76' },
+      confetti: ['#1f6b48', '#c88a2e', '#2a7b76', '#e2c18b', '#14452f'],
+      art:
+        '<path d="M74 56q10-6 18 0q8-6 18 0" fill="none" stroke="#f0dfbc" stroke-width="2.4" stroke-linecap="round"/>' +
+        '<circle cx="100" cy="79" r="21" fill="#e8cfa0"/>' +
+        '<circle cx="80" cy="88" r="14" fill="#d9bc82"/>' +
+        '<circle cx="120" cy="88" r="14" fill="#d9bc82"/>' +
+        '<path d="M100 84v34M100 98l-12-9M100 94l12-8" stroke="#14452f" stroke-width="3.6" stroke-linecap="round"/>' +
+        '<path d="M56 122q22-8 44 0t44 0" fill="none" stroke="#7fd1c6" stroke-width="3.2" stroke-linecap="round"/>' +
+        '<path d="M64 130q18-6 36 0t36 0" fill="none" stroke="#f0dfbc" stroke-width="2" stroke-linecap="round" opacity=".75"/>',
+      mini:
+        '<circle cx="32" cy="24" r="10" fill="#e8cfa0"/>' +
+        '<circle cx="22" cy="29" r="7" fill="#d9bc82"/>' +
+        '<circle cx="42" cy="29" r="7" fill="#d9bc82"/>' +
+        '<path d="M32 26v18" stroke="#0d3022" stroke-width="2.6" stroke-linecap="round"/>' +
+        '<path d="M14 48q9-4 18 0t18 0" fill="none" stroke="#7fd1c6" stroke-width="2.4" stroke-linecap="round"/>'
+    },
+    'ho-tri-an': {
+      name: 'Kỹ sư nhí Dòng điện Trị An',
+      motto: 'Thủy điện lớn nhất miền Nam · 400 MW trên sông Đồng Nai',
+      kicker: 'Chúc mừng em!',
+      cta: 'Tuyệt vời!',
+      frame: 'turbine',
+      palette: { rim1: '#f8e3b2', rim2: '#d49a2a', rim3: '#82570e', bg1: '#1c7291', bg2: '#072b38', rib1: '#135d78', rib2: '#072b38', accent: '#f8e3b2', sub: '#c85a17' },
+      confetti: ['#176b87', '#d49a2a', '#2986a3', '#c85a17', '#ecc468'],
+      art:
+        '<path d="M104 45L86 76h14l-5 20 19-30h-14z" fill="#f8e3b2"/>' +
+        '<path d="M58 96h84l-6 18H64z" fill="#e6c478"/>' +
+        '<path d="M74 96v18M87 96v18M100 96v18M113 96v18M126 96v18" stroke="#0a3b4d" stroke-width="2.6"/>' +
+        '<path d="M54 122q11-6 23 0t23 0 23 0 23 0" fill="none" stroke="#9be0f5" stroke-width="3.2" stroke-linecap="round"/>' +
+        '<path d="M62 131q10-5 19 0t19 0 19 0 19 0" fill="none" stroke="#f8e3b2" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>',
+      mini:
+        '<path d="M34 12L24 29h8l-3 12 11-18h-8z" fill="#f8e3b2"/>' +
+        '<path d="M14 44q9-4 18 0t18 0" fill="none" stroke="#9be0f5" stroke-width="2.8" stroke-linecap="round"/>' +
+        '<path d="M18 51q7-3 14 0t14 0" fill="none" stroke="#f8e3b2" stroke-width="2" stroke-linecap="round"/>'
+    },
+    'nha-lao-tan-hiep': {
+      name: 'Ngọn lửa Kiên trung Tân Hiệp',
+      motto: 'Ý chí bất khuất · Phá khám Tân Hiệp (02/12/1956)',
+      kicker: 'Chúc mừng em!',
+      cta: 'Tuyệt vời!',
+      palette: { rim1: '#ead08f', rim2: '#c09138', rim3: '#755315', bg1: '#633934', bg2: '#261918', rib1: '#9b2226', rib2: '#5c1417', accent: '#f3dc9c', sub: '#9b2226' },
+      confetti: ['#c09138', '#9b2226', '#633934', '#e2c27b', '#7a463f'],
+      art:
+        '<path d="M66 64v54M78 68v46M122 68v46M134 64v54" stroke="#e2c27b" stroke-width="2.6" stroke-linecap="round" opacity=".45"/>' +
+        '<path d="M78 88l-14-6M122 88l14-6" stroke="#f3dc9c" stroke-width="2.6" stroke-linecap="round"/>' +
+        '<path d="M100 50c12 14 18 24 14 38-3 10-10 15-14 17-4-2-11-7-14-17-4-14 2-24 14-38z" fill="#c9362b"/>' +
+        '<path d="M100 62c7 9 10 16 7 25-2 6-5 9-7 11-2-2-5-5-7-11-3-9 0-16 7-25z" fill="#f5e1a4"/>' +
+        '<path d="M91 106h18l-3 22H94z" fill="#e2c27b"/>' +
+        '<path d="M84 106h32" stroke="#f5e1a4" stroke-width="3.2" stroke-linecap="round"/>' +
+        '<path d="M100 40l2.2 5 5.4.5-4.1 3.5 1.3 5.2L100 51.4l-4.8 2.8 1.3-5.2-4.1-3.5 5.4-.5z" fill="#f5e1a4"/>',
+      mini:
+        '<path d="M17 20v24M47 20v24" stroke="#e2c27b" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>' +
+        '<path d="M32 13c7 8 10 14 8 22-2 6-6 9-8 10-2-1-6-4-8-10-2-8 1-14 8-22z" fill="#c9362b"/>' +
+        '<path d="M32 21c4 5 5.5 9 4 14-1 3.5-3 5-4 6-1-1-3-2.5-4-6-1.5-5 0-9 4-14z" fill="#f5e1a4"/>' +
+        '<rect x="28" y="45" width="8" height="8" rx="1" fill="#e2c27b"/>'
+    },
+    'chua-ong': {
+      name: 'Người gìn giữ Di sản Thất Phủ Cổ Miếu',
+      motto: 'Chùa Ông Cù Lao Phố · Giao lưu văn hóa (1684)',
+      kicker: 'Chúc mừng em!',
+      cta: 'Tuyệt vời!',
+      palette: { rim1: '#f7e2a6', rim2: '#d49e35', rim3: '#875d12', bg1: '#9c2822', bg2: '#4d1311', rib1: '#1d5c5c', rib2: '#0f3636', accent: '#f7e2a6', sub: '#1d5c5c' },
+      confetti: ['#d49e35', '#9c2822', '#f7e2a6', '#1d5c5c', '#c85a17'],
+      art:
+        '<circle cx="100" cy="57" r="6" fill="#f7e2a6"/>' +
+        '<path d="M54 78q16-2 26-14l20-8 20 8q10 12 26 14l-5 6q-15-2-25-11l-16-6-16 6q-10 9-25 11z" fill="#f7e2a6"/>' +
+        '<rect x="74" y="84" width="52" height="32" rx="2" fill="#f7e2a6"/>' +
+        '<path d="M88 116V98a12 12 0 0 1 24 0v18z" fill="#5c1614"/>' +
+        '<ellipse cx="64" cy="96" rx="5.5" ry="7.5" fill="#d49e35" stroke="#f7e2a6" stroke-width="1.5"/>' +
+        '<ellipse cx="136" cy="96" rx="5.5" ry="7.5" fill="#d49e35" stroke="#f7e2a6" stroke-width="1.5"/>' +
+        '<path d="M56 125q22-6 44 0t44 0" fill="none" stroke="#f7e2a6" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>',
+      mini:
+        '<circle cx="32" cy="17" r="2.8" fill="#f7e2a6"/>' +
+        '<path d="M10 30q10-2 16-8l6-3 6 3q6 6 16 8l-3 4q-9-2-15-7l-4-2-4 2q-6 5-15 7z" fill="#f7e2a6"/>' +
+        '<rect x="20" y="34" width="24" height="15" rx="1.5" fill="#f7e2a6"/>' +
+        '<path d="M27 49v-8a5 5 0 0 1 10 0v8z" fill="#5c1614"/>'
+    },
+    'soc-bom-bo': {
+      name: 'Nhịp chày Di sản Sóc Bom Bo',
+      motto: 'Tiếng chày trên Sóc Bom Bo · Văn hóa dân tộc S\'tiêng',
+      kicker: 'Chúc mừng em!',
+      cta: 'Tuyệt vời!',
+      frame: 'brocade',
+      palette: { rim1: '#f3d287', rim2: '#c98f2b', rim3: '#7d5314', bg1: '#6e4028', bg2: '#2e1a10', rib1: '#b83a24', rib2: '#6b1f12', accent: '#f3d287', sub: '#c84323' },
+      confetti: ['#c98f2b', '#b83a24', '#6e4028', '#f0c975', '#d96b27'],
+      art:
+        '<path d="M100 46c7 9 9 15 0 24-9-9-7-15 0-24z" fill="#e86a2c"/>' +
+        '<path d="M100 53c3.5 5 4.5 9 0 13-4.5-4-3.5-8 0-13z" fill="#f8e3a8"/>' +
+        '<path d="M70 66l60 36M130 66l-60 36" stroke="#f3d287" stroke-width="5.2" stroke-linecap="round"/>' +
+        '<path d="M74 98h52l-6 24H80z" fill="#e2b969"/>' +
+        '<path d="M80 122h40l4 6H76z" fill="#c98f2b"/>' +
+        '<path d="M62 114l6-6 6 6 6-6M120 114l6-6 6 6 6-6" fill="none" stroke="#f3d287" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>',
+      mini:
+        '<path d="M32 11c4 5 5 8.5 0 13-5-4.5-4-8 0-13z" fill="#e86a2c"/>' +
+        '<path d="M17 22l30 18M47 22L17 40" stroke="#f3d287" stroke-width="3.4" stroke-linecap="round"/>' +
+        '<path d="M20 39h24l-3 12H23z" fill="#e2b969"/>'
+    }
+  };
+  BADGES['van-mieu-tran-bien'] = BADGES['tran-bien-heritage-v2'];
+
+  function getBadgeSpec() {
+    return BADGES[state.id] || BADGES['tran-bien-heritage-v2'];
+  }
+  function badgeName() {
+    var spec = getBadgeSpec();
+    return (spec && spec.name) || CONFIG.BADGE_NAME;
+  }
+  function badgeSvg(spec, mode) {
+    var p = spec.palette, id = (mode || 'full') + '-' + (state.id || 'default').replace(/[^a-z0-9]/gi, '');
+    if (mode === 'mini') {
+      return '<svg class="award__svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">' +
+        '<defs><linearGradient id="mr-' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + p.rim1 + '"/><stop offset="1" stop-color="' + p.rim3 + '"/></linearGradient>' +
+        '<linearGradient id="mb-' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + p.bg1 + '"/><stop offset="1" stop-color="' + p.bg2 + '"/></linearGradient></defs>' +
+        '<circle cx="32" cy="32" r="30" fill="url(#mr-' + id + ')"/><circle cx="32" cy="32" r="25.5" fill="url(#mb-' + id + ')" stroke="' + p.rim1 + '" stroke-width="1.4" stroke-opacity=".85"/>' +
+        spec.mini + '</svg>';
+    }
+    var cy = spec.solemn ? 100 : 90;
+    var dy = spec.solemn ? 10 : 0;
+    var ribbons = spec.solemn ? '' :
+      '<path d="M62 138L44 196l26-12 14 16 12-50z" fill="url(#rb-' + id + ')"/>' +
+      '<path d="M138 138l18 58-26-12-14 16-12-50z" fill="url(#rb-' + id + ')"/>' +
+      '<path d="M56 184l14-46M144 184l-14-46" stroke="' + p.rim1 + '" stroke-width="1.6" stroke-opacity=".55"/>';
+    var outerRim = '';
+    if (spec.frame === 'octagon') {
+      outerRim = '<polygon points="100,12 155,35 178,90 155,145 100,168 45,145 22,90 45,35" fill="url(#rm-' + id + ')" stroke="' + p.rim3 + '" stroke-width="2"/>';
+    } else if (spec.frame === 'turbine') {
+      outerRim = '<circle cx="100" cy="' + cy + '" r="79" fill="none" stroke="' + p.rim2 + '" stroke-width="6" stroke-dasharray="10 6.5"/>' +
+        '<circle cx="100" cy="' + cy + '" r="75" fill="url(#rm-' + id + ')"/>';
+    } else if (spec.frame === 'brocade') {
+      outerRim = '<circle cx="100" cy="' + cy + '" r="78" fill="url(#rm-' + id + ')"/>' +
+        '<circle cx="100" cy="' + cy + '" r="71" fill="none" stroke="' + p.bg2 + '" stroke-width="2.2" stroke-dasharray="6 4"/>';
+    } else {
+      outerRim = '<circle cx="100" cy="' + cy + '" r="78" fill="url(#rm-' + id + ')"/>';
+    }
+    var innerRing = spec.solemn
+      ? '<circle cx="100" cy="' + cy + '" r="65" fill="url(#bg-' + id + ')" stroke="' + p.rim1 + '" stroke-width="2" stroke-opacity=".85"/>' +
+        '<circle cx="100" cy="' + cy + '" r="59" fill="none" stroke="' + p.rim1 + '" stroke-width="1" stroke-opacity=".4"/>'
+      : '<circle cx="100" cy="' + cy + '" r="64" fill="url(#bg-' + id + ')" stroke="' + p.rim1 + '" stroke-width="3" stroke-dasharray="4 5"/>' +
+        '<circle cx="100" cy="' + cy + '" r="58" fill="none" stroke="' + p.rim1 + '" stroke-width="1" stroke-opacity=".35"/>';
+    return '<svg viewBox="0 0 200 200" aria-hidden="true" focusable="false"><defs>' +
+      '<linearGradient id="rm-' + id + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + p.rim1 + '"/><stop offset=".5" stop-color="' + p.rim2 + '"/><stop offset="1" stop-color="' + p.rim3 + '"/></linearGradient>' +
+      '<linearGradient id="bg-' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + p.bg1 + '"/><stop offset="1" stop-color="' + p.bg2 + '"/></linearGradient>' +
+      '<linearGradient id="rb-' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + p.rib1 + '"/><stop offset="1" stop-color="' + p.rib2 + '"/></linearGradient>' +
+      '</defs>' + ribbons + outerRim + innerRing +
+      (dy ? '<g transform="translate(0,' + dy + ')">' + spec.art + '</g>' : spec.art) + '</svg>';
+  }
+  function updateFavicon(spec) {
+    var link = $('link[rel="icon"]');
+    if (!link || !spec) return;
+    var p = spec.palette;
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="' + p.bg2 + '"/><circle cx="32" cy="32" r="27" fill="none" stroke="' + p.rim2 + '" stroke-width="2.5"/>' + spec.mini + '</svg>';
+    link.setAttribute('href', 'data:image/svg+xml,' + encodeURIComponent(svg));
+  }
 
   function renderHero(d) {
     var ov = d.overview || {}, md = d.metadata || {}, hc = ov.heritage_classification || {}, cl = ov.current_location || {};
@@ -912,11 +1179,6 @@
       html += '<p class="empty">Chưa có ảnh hợp lệ trong hồ sơ này.</p>';
     }
     html += '</section>';
-    var missing = all.filter(function (g) { return !isHttp(g.url); });
-    if (!isMountain() && !isTaThiet() && !isChuaChan() && !isHoTriAn() && missing.length) {
-      html += '<section class="missing"><h2 class="block__title block__title--sm">' + icon('camera') + ' Ảnh cần bổ sung khi khảo sát thực địa <span class="count">' + missing.length + '</span></h2><ul>' +
-        missing.map(function (g) { return '<li><span class="missing__id">' + esc(g.id) + '</span><div><strong>' + esc(g.title) + '</strong>' + (has(g.description) ? '<p>' + esc(g.description) + '</p>' : '') + (has(g.usage_notes) ? '<p class="small muted">' + esc(g.usage_notes) + '</p>' : '') + '</div></li>'; }).join('') + '</ul></section>';
-    }
     $('#panel-gallery').innerHTML = html;
   }
 
@@ -1032,12 +1294,20 @@
         return '<button type="button" class="chip' + (state.quiz.level === l ? ' is-active' : '') + '" data-action="q-filter" data-level="' + esc(l) + '" aria-pressed="' + (state.quiz.level === l) + '">' + esc(levelInfo(l).full) + ' <b>' + n + '</b></button>';
       }).join('');
     var earned = state.quiz.badge;
-    if (isMemorial()) return '<div class="quiz-head card"><p>Đã hoàn thành ' + t.done + '/' + t.total + ' câu hỏi</p><div class="bar bar--lg" role="progressbar" aria-label="Tiến độ ôn tập" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><span style="width:' + pct + '%"></span></div>' + (earned ? '<p>Ghi nhớ lịch sử – Trân trọng hòa bình</p>' : '') + '</div><div class="chips-scroll" role="group" aria-label="Lọc theo cấp độ">' + chips + '</div>';
+    var spec = getBadgeSpec();
+    if (isMemorial()) {
+      return '<div class="quiz-head card"><p>Đã hoàn thành ' + t.done + '/' + t.total + ' câu hỏi</p>' +
+        '<div class="bar bar--lg" role="progressbar" aria-label="Tiến độ ôn tập" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><span style="width:' + pct + '%"></span></div>' +
+        '<div class="award award--memorial ' + (earned ? 'is-earned' : '') + '"><span class="award__seal" aria-hidden="true">' + badgeSvg(spec, 'mini') + '</span><div><strong>' + esc(spec.name) + '</strong>' +
+        '<p class="small">' + (earned ? esc(spec.motto) : 'Hoàn thành ' + t.total + '/' + t.total + ' câu suy ngẫm để mở biểu trưng tưởng niệm.') + '</p></div>' +
+        (earned ? '<button type="button" class="btn btn--outline btn--sm" data-action="badge-show">Xem</button>' : '') + '</div></div>' +
+        '<div class="chips-scroll" role="group" aria-label="Lọc theo cấp độ">' + chips + '</div>';
+    }
     return '<div class="quiz-head card"><div class="quiz-head__row"><div><p class="quiz-head__big">' + t.done + '<small>/' + t.total + ' câu</small></p><p class="muted small">Đã hoàn thành</p></div>' +
       '<div class="quiz-head__score"><p class="quiz-head__big">' + t.pts + '<small>/' + t.max + ' điểm</small></p><p class="muted small">Trắc nghiệm đúng ' + t.correct + '/' + t.mcDone + '</p></div></div>' +
       '<div class="bar bar--lg" role="progressbar" aria-label="Tiến độ quiz" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><span style="width:' + pct + '%"></span></div>' +
-      '<div class="award ' + (earned ? 'is-earned' : '') + '"><span class="award__seal" aria-hidden="true">★</span><div><strong>' + esc(badgeName()) + '</strong>' +
-      '<p class="small">' + (earned ? 'Bạn đã sở hữu huy hiệu này!' : 'Hoàn thành ' + t.total + '/' + t.total + ' câu để nhận huy hiệu.') + '</p></div>' +
+      '<div class="award ' + (earned ? 'is-earned' : '') + '"><span class="award__seal" aria-hidden="true">' + badgeSvg(spec, 'mini') + '</span><div><strong>' + esc(spec.name) + '</strong>' +
+      '<p class="small">' + (earned ? 'Đã mở khóa · ' + esc(spec.motto) : 'Hoàn thành ' + t.total + '/' + t.total + ' câu để nhận huy hiệu.') + '</p></div>' +
       (earned ? '<button type="button" class="btn btn--gold btn--sm" data-action="badge-show">Xem</button>' : '') + '</div></div>' +
       '<div class="chips-scroll" role="group" aria-label="Lọc theo cấp độ">' + chips + '</div>';
   }
@@ -1083,33 +1353,41 @@
   }
   function showBadge() {
     var t = quizTotals();
-    if (isMemorial()) {
+    var spec = getBadgeSpec();
+    var dlg = $('#badgeDlg');
+    dlg.classList.toggle('is-memorial', !!spec.solemn);
+    if (spec.solemn) {
       $('#confetti').innerHTML = '';
-      $('#badgeBody').innerHTML = '<h2 class="badge__title" id="badgeTitle">Ghi nhớ lịch sử – Trân trọng hòa bình</h2><p>Đã hoàn thành phần ôn tập và suy ngẫm.</p><button type="button" class="btn btn--primary" data-action="close-dialog">Đóng</button>';
-      showDialog($('#badgeDlg'));
+      $('#badgeBody').innerHTML =
+        '<div class="medal medal--solemn" aria-hidden="true">' + badgeSvg(spec, 'full') + '</div>' +
+        '<p class="badge__kicker">' + esc(spec.kicker) + '</p>' +
+        '<h2 class="badge__title" id="badgeTitle">' + esc(spec.name) + '</h2>' +
+        '<p class="badge__motto">' + esc(spec.motto) + '</p>' +
+        '<p>Em đã hoàn thành <strong>' + t.done + '/' + t.total + '</strong> câu ôn tập và suy ngẫm về <strong>' + esc((state.data.overview || {}).official_name || 'di tích') + '</strong>.</p>' +
+        '<p class="muted small">' + esc(new Date().toLocaleDateString('vi-VN')) + '</p>' +
+        '<button type="button" class="btn btn--primary" data-action="close-dialog">' + esc(spec.cta) + '</button>';
+      showDialog(dlg);
       return;
     }
     $('#badgeBody').innerHTML =
-      '<div class="medal" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dc9c"/><stop offset=".5" stop-color="#c9973f"/><stop offset="1" stop-color="#8f6420"/></linearGradient>' +
-      '<linearGradient id="gJade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a9490"/><stop offset="1" stop-color="#0a4a50"/></linearGradient></defs>' +
-      '<path d="M62 140L44 196l26-12 14 16 12-50z" fill="url(#gJade)"/><path d="M138 140l18 56-26-12-14 16-12-50z" fill="url(#gJade)"/>' +
-      '<circle cx="100" cy="90" r="78" fill="url(#gGold)"/><circle cx="100" cy="90" r="64" fill="url(#gJade)" stroke="#f3dc9c" stroke-width="3" stroke-dasharray="4 5"/>' +
-      '<path d="M58 92q14-4 22-14l20-12 20 12q8 10 22 14l-6 4q-10-4-18-12l-18-10-18 10q-8 8-18 12z" fill="#f3dc9c"/><rect x="76" y="96" width="48" height="26" rx="2" fill="#f3dc9c"/><rect x="94" y="104" width="12" height="18" fill="#0a4a50"/></svg></div>' +
-      '<p class="badge__kicker">Chúc mừng em!</p><h2 class="badge__title" id="badgeTitle">' + esc(badgeName()) + '</h2>' +
+      '<div class="medal" aria-hidden="true">' + badgeSvg(spec, 'full') + '</div>' +
+      '<p class="badge__kicker">' + esc(spec.kicker) + '</p>' +
+      '<h2 class="badge__title" id="badgeTitle">' + esc(spec.name) + '</h2>' +
+      '<p class="badge__motto">' + esc(spec.motto) + '</p>' +
       '<p>Em đã hoàn thành <strong>' + t.done + '/' + t.total + '</strong> câu hỏi về <strong>' + esc((state.data.overview || {}).official_name || 'di tích') + '</strong> với <strong>' + t.pts + '/' + t.max + '</strong> điểm.</p>' +
-      '<p class="muted small">' + esc(new Date().toLocaleDateString('vi-VN')) + '</p>' +
-      '<button type="button" class="btn btn--primary" data-action="close-dialog">Tuyệt vời!</button>';
+      '<p class="muted small">' + esc(CONFIG.BADGE_NAME) + ' · ' + esc(new Date().toLocaleDateString('vi-VN')) + '</p>' +
+      '<button type="button" class="btn btn--primary" data-action="close-dialog">' + esc(spec.cta) + '</button>';
     var c = $('#confetti');
     c.innerHTML = '';
-    if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      var colors = ['#c49a3a', '#117a7c', '#e4c777', '#9c2f1f', '#1a9490'];
+    var colors = arr(spec.confetti);
+    if (colors.length && (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
       for (var i = 0; i < 30; i++) {
         var s = document.createElement('i');
         s.style.cssText = 'left:' + (Math.random() * 100) + '%;background:' + colors[i % colors.length] + ';animation-delay:' + (Math.random() * 0.8) + 's;animation-duration:' + (1.8 + Math.random() * 1.6) + 's';
         c.appendChild(s);
       }
     }
-    showDialog($('#badgeDlg'));
+    showDialog(dlg);
   }
 
   /* ---------------------------------------------------------------
@@ -1514,6 +1792,7 @@
     if (isChuaChan()) document.documentElement.setAttribute('data-theme', 'sacred-peak');
     if (isHoTriAn()) document.documentElement.setAttribute('data-theme', 'hydro-reservoir');
     if (isTanHiep()) document.documentElement.setAttribute('data-theme', 'tan-hiep-memorial');
+    updateFavicon(getBadgeSpec());
     $('#stateLoading').hidden = true;
     renderHero(d);
     if (isMountain()) {
