@@ -1,4 +1,3 @@
-/* Dữ liệu nhúng sẵn – TỰ SINH từ data/di-tich/mo-tap-the-3000-nguoi.json bằng tools/build-fallback.ps1. Đừng sửa tay. */
 window.FALLBACK_HERITAGE_DATA_BY_ID = window.FALLBACK_HERITAGE_DATA_BY_ID || {};
 window.FALLBACK_HERITAGE_DATA_BY_ID["mo-tap-the-3000-nguoi"] = {
   "schema_version": "2.0",

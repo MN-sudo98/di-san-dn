@@ -1172,123 +1172,228 @@
   "gallery": [
     {
       "id": "IMG-01",
-      "category": "Ảnh bối cảnh địa lý",
-      "title": "Cảnh quan một nhánh sông Đồng Nai chảy qua Cù lao Phố (bối cảnh không gian di tích)",
-      "description": "Ảnh Wikimedia Commons xác thực chụp một nhánh sông Đồng Nai chảy qua Cù lao Phố (khu vực tọa lạc của Chùa Ông / Thất Phủ Cổ Miếu). Đây là ảnh bối cảnh địa lý của Cù lao Phố, không phải ảnh chụp trực tiếp kiến trúc Chùa Ông.",
+      "category": "Ảnh toàn cảnh",
+      "title": "Toàn cảnh Chùa Ông (Thất Phủ Cổ Miếu) nhìn từ sông Đồng Nai",
+      "description": "Góc nhìn toàn cảnh khuôn viên Chùa Ông (Thất Phủ Cổ Miếu) bên bờ sông Đồng Nai tại Cù lao Phố, phường Trấn Biên, thành phố Đồng Nai với cổng Tam quan, tán cây si cổ thụ, mái ngói âm dương Tiền điện và lầu Quan Âm Các.",
       "related_architecture_ids": [
-        "ARCH-01"
+        "ARCH-01",
+        "ARCH-02",
+        "ARCH-06"
       ],
-      "image_content": "Toàn cảnh một nhánh sông Đồng Nai chảy qua Cù lao Phố (trong khung hình có cầu Ghềnh), minh họa bối cảnh sông nước thương cảng Nông Nại Đại Phố xưa.",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/M%E1%BB%99t_nh%C3%A1nh_s%C3%B4ng_%C4%90%E1%BB%93ng_Nai_ch%E1%BA%A3y_qua_c%C3%B9_lao_Ph%E1%BB%91.jpg",
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:M%E1%BB%99t_nh%C3%A1nh_s%C3%B4ng_%C4%90%E1%BB%93ng_Nai_ch%E1%BA%A3y_qua_c%C3%B9_lao_Ph%E1%BB%91.jpg",
-      "author": "Bùi Thụy Đào Nguyên",
-      "license": "CC BY-SA 3.0",
-      "resolution": "3296x2472",
-      "accessed_date": "2026-12-01",
-      "usage_notes": "Ghi công tác giả Bùi Thụy Đào Nguyên và giữ nguyên giấy phép CC BY-SA 3.0; chú thích rõ đây là ảnh bối cảnh sông Đồng Nai – Cù lao Phố. Tuyệt đối KHÔNG lấy nhầm ảnh các Chùa Ông tại Hội An, Cần Thơ, TP.HCM, Vĩnh Long hay Phan Rang trên Wikimedia Commons.",
+      "image_content": "Toàn cảnh khuôn viên Thất Phủ Cổ Miếu nhìn từ sông Đồng Nai với cổng Tam quan, cây si cổ thụ và mái ngói âm dương.",
+      "url": "https://danviet.ex-cdn.com/files/f1/296231569849192448/2021/6/17/base64-16239253079461202087636.png",
+      "source_name": "Báo điện tử Dân Việt",
+      "source_url": "https://danviet.vn/that-phu-co-mieu-o-tinh-dong-nai-noi-giao-thoa-giua-hai-nen-van-hoa-viet-namtrung-hoa-o-nam-bo-20210617182822536-d957580.html",
+      "author": "TPCM",
+      "license": "Tư liệu báo chí Báo điện tử Dân Việt (danviet.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1353x671",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ Báo điện tử Dân Việt (tác giả TPCM), ghi rõ nguồn khi sử dụng cho mục đích giáo dục.",
       "verification_status": "verified",
       "source_ids": [
-        "SRC-17"
+        "SRC-18"
       ]
     },
     {
-      "id": "IMG-REQ-01",
+      "id": "IMG-02",
       "category": "Ảnh từng công trình",
-      "title": "Ảnh Cổng Tam quan và Sân trước Chùa Ông (Thất Phủ Cổ Miếu, Cù lao Phố)",
-      "description": "Cần chụp thực địa mặt tiền Cổng Tam quan hướng ra sông Đồng Nai, cặp tượng lân đá xanh Bửu Long, cây si cổ thụ và miếu Năm Bà Ngũ Hành tại phường Trấn Biên, thành phố Đồng Nai.",
+      "title": "Cổng Tam quan Chùa Ông (Thất Phủ Cổ Miếu)",
+      "description": "Cổng Tam quan lợp ngói âm dương men xanh, trên đỉnh đắp nổi lưỡng long tranh châu, dưới treo bức hoành phi chữ Hán '七府古廟' (Thất Phủ Cổ Miếu) cùng đôi sư tử đá chầu hai bên lối vào tại Cù lao Phố.",
       "related_architecture_ids": [
         "ARCH-01"
       ],
-      "image_content": "Toàn cảnh mặt tiền Cổng Tam quan, số nhà 48 Đặng Đại Độ, cây si cổ thụ và miếu Ngũ Hành.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
+      "image_content": "Cổng Tam quan mái ngói âm dương xanh, bức hoành phi Thất Phủ Cổ Miếu và cặp tượng lân/sư tử đá chầu hai bên.",
+      "url": "https://cdn.dongnai.gov.vn/uploads/tranbien/news/2026_01/chua-ong-10.jpg",
+      "source_name": "Trang thông tin điện tử phường Trấn Biên",
+      "source_url": "https://tranbien.dongnai.gov.vn/vi/news/di-tich-ton-giao-tin-nguong/chua-ong-that-phu-co-mieu-dau-an-lich-su-hon-300-nam-ben-dong-song-dong-nai-472.html",
       "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Cần chụp thực địa tại Chùa Ông (Thất Phủ Cổ Miếu) Cù lao Phố; hiện Wikimedia Commons chưa có ảnh xác thực riêng cho công trình này.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "license": "Trang thông tin điện tử phường Trấn Biên (tranbien.dongnai.gov.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2560x1922",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Trang thông tin điện tử phường Trấn Biên, ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-19"
+      ]
     },
     {
-      "id": "IMG-REQ-02",
+      "id": "IMG-03",
+      "category": "Ảnh từng công trình",
+      "title": "Tiền điện Thất Phủ Cổ Miếu",
+      "description": "Mặt tiền Tiền điện Thất Phủ Cổ Miếu nổi bật với tường gạch đỏ, hệ mái ngói âm dương, đôi sư tử đá và đỉnh hương đá khắc chữ '七府古廟' đặt trang trọng tại sân trước.",
+      "related_architecture_ids": [
+        "ARCH-01",
+        "ARCH-03"
+      ],
+      "image_content": "Mặt tiền Tiền điện tường gạch đỏ, đỉnh hương đá và cặp sư tử đá trước cửa Tiền điện.",
+      "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2025/12/03/1764773243431_7d60d6b5-3c8d-47d6-a031-c52efa41a48f.jpeg",
+      "source_name": "Vietnam.vn (Báo Pháp Luật Việt Nam)",
+      "source_url": "https://www.vietnam.vn/that-phu-co-mieu-bieu-tuong-giao-thoa-van-hoa-viet-hoa",
+      "author": null,
+      "license": "Vietnam.vn / Báo Pháp Luật Việt Nam / ghi nguồn khi sử dụng",
+      "resolution": "1280x854",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ cổng thông tin Vietnam.vn (nguồn Báo Pháp Luật Việt Nam), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-20"
+      ]
+    },
+    {
+      "id": "IMG-04",
+      "category": "Ảnh từng công trình",
+      "title": "Quan Âm Các hai tầng trong khuôn viên Chùa Ông",
+      "description": "Công trình Quan Âm Các kiến trúc hai tầng lợp mái ngói lưu ly xanh, lan can đá chạm trổ hoa văn truyền thống và cầu thang dẫn lên tầng trên trong khuôn viên Thất Phủ Cổ Miếu.",
+      "related_architecture_ids": [
+        "ARCH-06"
+      ],
+      "image_content": "Ngoại thất Quan Âm Các hai tầng mái ngói lưu ly xanh và lan can chạm trổ.",
+      "url": "https://cdn.dongnai.gov.vn/uploads/tranbien/news/2026_01/chua-ong-06.jpg",
+      "source_name": "Trang thông tin điện tử phường Trấn Biên",
+      "source_url": "https://tranbien.dongnai.gov.vn/vi/news/di-tich-ton-giao-tin-nguong/chua-ong-that-phu-co-mieu-dau-an-lich-su-hon-300-nam-ben-dong-song-dong-nai-472.html",
+      "author": null,
+      "license": "Trang thông tin điện tử phường Trấn Biên (tranbien.dongnai.gov.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2568x1926",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Trang thông tin điện tử phường Trấn Biên, ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-19"
+      ]
+    },
+    {
+      "id": "IMG-05",
       "category": "Ảnh chi tiết kiến trúc",
-      "title": "Ảnh Hệ mái ngói âm dương và Quần thể phù điêu gốm Cây Mai (lò Bửu Nguyên 1894)",
-      "description": "Cần chụp góc cận cảnh rõ nét hệ mái ngói âm dương và các tiểu tượng gốm men xanh trên bờ nóc Tiền điện (Lưỡng long tranh châu, Cá vượt vũ môn, Vinh quy bái tổ, Ông Nhật – Bà Nguyệt).",
+      "title": "Mái ngói âm dương và phù điêu gốm Cây Mai trên bờ nóc Chùa Ông",
+      "description": "Chi tiết bờ nóc Tiền điện lợp ngói âm dương men xanh trang trí quần thể tượng gốm Cây Mai (lò Bửu Nguyên chế tác cuối thế kỷ XIX) mô phỏng các tích cổ và sinh hoạt lễ hội truyền thống.",
       "related_architecture_ids": [
         "ARCH-02"
       ],
-      "image_content": "Hệ mái ngói âm dương cùng các cụm tiểu tượng, phù điêu gốm Cây Mai chế tác năm 1894.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
+      "image_content": "Cận cảnh bờ nóc mái ngói âm dương gắn quần thể tiểu tượng và phù điêu gốm Cây Mai men xanh.",
+      "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2025/12/03/1764773243587_ee78a5b8-0b27-4071-a312-e04631f346a7.jpeg",
+      "source_name": "Vietnam.vn (Báo Pháp Luật Việt Nam)",
+      "source_url": "https://www.vietnam.vn/that-phu-co-mieu-bieu-tuong-giao-thoa-van-hoa-viet-hoa",
       "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Chụp bằng ống kính tele từ sân trước để giữ nguyên vẹn khoảng cách an toàn với công trình cổ.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "license": "Vietnam.vn / Báo Pháp Luật Việt Nam / ghi nguồn khi sử dụng",
+      "resolution": "1280x854",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh cận cảnh chi tiết gốm Cây Mai trên mái Chùa Ông từ Vietnam.vn, ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-20"
+      ]
     },
     {
-      "id": "IMG-REQ-03",
-      "category": "Ảnh từng công trình",
-      "title": "Ảnh Tiền điện, Võ ca (Phương đình) và Sân Thiên tỉnh (Giếng trời)",
-      "description": "Cần bổ sung ảnh nội thất Tiền điện với cột gỗ kê chân tảng đá xanh Bửu Long, bao lam thếp vàng và góc nhìn ngước lên khoảng Sân Thiên tỉnh giữa Tiền điện và Chính điện.",
-      "related_architecture_ids": [
-        "ARCH-03",
-        "ARCH-04"
-      ],
-      "image_content": "Cột gỗ, chân tảng đá Bửu Long, hoành phi bao lam và khoảng giếng trời Thiên tỉnh lộ thiên.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Xin phép Ban Trị sự Thất Phủ Cổ Miếu trước khi chụp không gian nội điện và tắt đèn flash hoàn toàn.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
-    },
-    {
-      "id": "IMG-REQ-04",
+      "id": "IMG-06",
       "category": "Ảnh nội thất và hiện vật",
-      "title": "Ảnh Chính điện thờ Quan Thánh Đế Quân và Hậu điện (Quan Âm Các, Bao Công)",
-      "description": "Cần bổ sung ảnh không gian Chính điện (khám thờ Quan Công – Quan Bình – Châu Xương, ban Thiên Hậu, Kim Hoa Nương Nương) và Hậu điện khi được Ban Trị sự cho phép.",
+      "title": "Lâu thuyền (Nghi môn) chạm khắc gỗ thếp vàng năm 1894",
+      "description": "Hiện vật Lâu thuyền (Nghi môn) chạm khắc gỗ thếp vàng tinh xảo chế tác năm Quang Tự Giáp Ngọ (1894), treo phía trước bức đại tự đá '七府古廟' tại cửa Tiền điện.",
       "related_architecture_ids": [
-        "ARCH-05",
-        "ARCH-06"
+        "ARCH-03"
       ],
-      "image_content": "Khám thờ Quan Thánh Đế Quân áo gấm xanh, đồ thờ đồng cổ và các gian thờ phối tự ở Chính điện – Hậu điện.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
+      "image_content": "Lâu thuyền gỗ chạm lộng sơn son thếp vàng năm 1894 và bức đại tự đá Thất Phủ Cổ Miếu.",
+      "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2025/12/03/1764773243815_d8860bd6-c3f0-4adf-9f8e-2ef268eb76b9.jpeg",
+      "source_name": "Vietnam.vn (Báo Pháp Luật Việt Nam)",
+      "source_url": "https://www.vietnam.vn/that-phu-co-mieu-bieu-tuong-giao-thoa-van-hoa-viet-hoa",
       "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Cần xin phép trực tiếp Ban Trị sự, không chụp ảnh bằng flash hoặc chắn lối người đang dâng hương.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "license": "Vietnam.vn / Báo Pháp Luật Việt Nam / ghi nguồn khi sử dụng",
+      "resolution": "1280x854",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh hiện vật gỗ chạm khắc cổ tại Tiền điện từ Vietnam.vn, ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-20"
+      ]
     },
     {
-      "id": "IMG-REQ-05",
+      "id": "IMG-07",
+      "category": "Ảnh nội thất và hiện vật",
+      "title": "Chính điện thờ Quan Thánh Đế Quân",
+      "description": "Không gian Chính điện thờ Quan Thánh Đế Quân trang nghiêm với bao lam chạm lộng sơn son thếp vàng, liễn đối chữ Hán và hoành phi '義氣磅礴' (Nghĩa khí bàng bạc).",
+      "related_architecture_ids": [
+        "ARCH-05"
+      ],
+      "image_content": "Khám thờ Quan Thánh Đế Quân, bao lam sơn son thếp vàng và hệ thống hoành phi câu đối tại Chính điện.",
+      "url": "https://cdn.dongnai.gov.vn/uploads/tranbien/news/2026_01/chua-ong-12.jpg",
+      "source_name": "Trang thông tin điện tử phường Trấn Biên",
+      "source_url": "https://tranbien.dongnai.gov.vn/vi/news/di-tich-ton-giao-tin-nguong/chua-ong-that-phu-co-mieu-dau-an-lich-su-hon-300-nam-ben-dong-song-dong-nai-472.html",
+      "author": null,
+      "license": "Trang thông tin điện tử phường Trấn Biên (tranbien.dongnai.gov.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2568x1926",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao không gian Chính điện từ Trang thông tin điện tử phường Trấn Biên, ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-19"
+      ]
+    },
+    {
+      "id": "IMG-08",
       "category": "Ảnh hoạt động văn hóa",
-      "title": "Ảnh Lễ hội truyền thống Chùa Ông (Nghi thức Nghinh thần đầu xuân)",
-      "description": "Cần sưu tầm ảnh có bản quyền từ cơ quan văn hóa/báo chí địa phương hoặc chụp thực tế dịp mùng 10–13 tháng Giêng âm lịch (nghi thức Nghinh thần đường bộ và đường thủy trên sông Đồng Nai).",
+      "title": "Lễ Nghinh thần xuất du đường bộ trong Lễ hội Chùa Ông",
+      "description": "Đoàn rước Nghinh thần với kiệu thỉnh sắc phong, lọng tàn và đội múa rồng diễu hành qua các tuyến phố khu vực Trấn Biên (thành phố Đồng Nai) trong dịp Lễ hội Chùa Ông.",
       "related_architecture_ids": [
         "ARCH-01",
         "ARCH-05"
       ],
-      "image_content": "Hoạt động rước kiệu Nghinh thần xuất du qua phố và trên sông Đồng Nai trong Lễ hội Chùa Ông.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
+      "image_content": "Đoàn rước kiệu Nghinh thần xuất du đường bộ cùng cờ lọng và đội múa rồng trong Lễ hội Chùa Ông.",
+      "url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2025/12/03/1764773244191_3d645fc3-26c2-4911-8334-867ff717ac5b.jpeg",
+      "source_name": "Vietnam.vn (Báo Pháp Luật Việt Nam)",
+      "source_url": "https://www.vietnam.vn/that-phu-co-mieu-bieu-tuong-giao-thoa-van-hoa-viet-hoa",
       "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Ghi rõ nguồn và xin phép bản quyền nếu sử dụng ảnh từ phóng sự Lễ hội Chùa Ông.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "license": "Vietnam.vn / Báo Pháp Luật Việt Nam / ghi nguồn khi sử dụng",
+      "resolution": "1280x853",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh lễ hội Di sản văn hóa phi vật thể quốc gia từ Vietnam.vn, ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-20"
+      ]
+    },
+    {
+      "id": "IMG-09",
+      "category": "Ảnh hoạt động văn hóa",
+      "title": "Nghi thức thả phúc khí cầu tại sân Chùa Ông Cù lao Phố",
+      "description": "Hơn một nghìn quả phúc khí cầu mang theo giấy ước nguyện cầu quốc thái dân an, bình an được thả tại sân trước Tiền điện Chùa Ông ở Cù lao Phố (phường Trấn Biên, thành phố Đồng Nai) trong Lễ hội Chùa Ông 2025.",
+      "related_architecture_ids": [
+        "ARCH-01",
+        "ARCH-03"
+      ],
+      "image_content": "Hoạt động thả hàng nghìn quả phúc khí cầu cầu bình an tại sân trước Chùa Ông.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202502/medium/2_20250210204130.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/chum-anh-ruc-ro-phuc-khi-cau-mang-nguyen-uoc-hanh-phuc-binh-an-tai-le-hoi-chua-ong-o-cu-lao-pho-54100.html",
+      "author": "Lò Văn Hợp",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1023x683",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ Báo Đồng Nai (tác giả Lò Văn Hợp), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-21"
+      ]
+    },
+    {
+      "id": "IMG-10",
+      "category": "Ảnh hoạt động văn hóa",
+      "title": "Thả hoa đăng trên sông Đồng Nai ngày kết Lễ hội Chùa Ông",
+      "description": "Hàng ngàn đèn hoa đăng được thả xuống dòng sông Đồng Nai vào tối 13 tháng Giêng (10/02/2025) trong nghi thức khép lại Lễ hội Chùa Ông bên bến sông Cù lao Phố.",
+      "related_architecture_ids": [
+        "ARCH-01"
+      ],
+      "image_content": "Nghi thức thả đèn hoa đăng lung linh trên sông Đồng Nai vào tối bế mạc Lễ hội Chùa Ông.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202502/medium/dsc_8659_medium_20250210204039_20250210213321.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/chum-anh-hoa-dang-lung-linh-huyen-ao-tren-song-dong-nai-trong-ngay-ket-le-hoi-chua-ong-58410.html",
+      "author": "Lò Văn Hợp",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1000x668",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ Báo Đồng Nai (tác giả Lò Văn Hợp), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-22"
+      ]
     }
   ],
   "quiz": {
@@ -2017,6 +2122,86 @@
       ],
       "reliability_level": "high",
       "notes": "Chỉ dùng làm ảnh bối cảnh Cù lao Phố; hiện chưa có ảnh trực tiếp Chùa Ông Biên Hòa trên Wikimedia Commons."
+    },
+    {
+      "source_id": "SRC-18",
+      "title": "Thất Phủ Cổ Miếu: Nơi giao thoa giữa hai nền văn hóa Việt Nam – Trung Hoa ở Nam Bộ",
+      "author_or_agency": "Báo điện tử Dân Việt — TPCM",
+      "source_type": "Báo chí chính thống",
+      "url": "https://danviet.vn/that-phu-co-mieu-o-tinh-dong-nai-noi-giao-thoa-giua-hai-nen-van-hoa-viet-namtrung-hoa-o-nam-bo-20210617182822536-d957580.html",
+      "url_note": "Bài viết và ảnh toàn cảnh Chùa Ông (Thất Phủ Cổ Miếu) bên bờ sông Đồng Nai tại Cù lao Phố.",
+      "published_date": "2021-06-17",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh toàn cảnh Chùa Ông (Thất Phủ Cổ Miếu) nhìn từ sông Đồng Nai (IMG-01)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo điện tử Dân Việt."
+    },
+    {
+      "source_id": "SRC-19",
+      "title": "Chùa Ông (Thất Phủ Cổ Miếu): Dấu ấn lịch sử hơn 300 năm bên dòng sông Đồng Nai",
+      "author_or_agency": "Trang thông tin điện tử phường Trấn Biên",
+      "source_type": "Cổng thông tin cơ quan nhà nước địa phương",
+      "url": "https://tranbien.dongnai.gov.vn/vi/news/di-tich-ton-giao-tin-nguong/chua-ong-that-phu-co-mieu-dau-an-lich-su-hon-300-nam-ben-dong-song-dong-nai-472.html",
+      "url_note": "Bài viết giới thiệu di tích và bộ ảnh kiến trúc Chùa Ông trên cổng thông tin điện tử phường Trấn Biên.",
+      "published_date": "2026-01",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh Cổng Tam quan Chùa Ông (IMG-02)",
+        "Ảnh Quan Âm Các hai tầng (IMG-04)",
+        "Ảnh Chính điện thờ Quan Thánh Đế Quân (IMG-07)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh độ phân giải cao từ Trang thông tin điện tử phường Trấn Biên."
+    },
+    {
+      "source_id": "SRC-20",
+      "title": "Thất Phủ Cổ Miếu: Biểu tượng giao thoa văn hóa Việt – Hoa",
+      "author_or_agency": "Vietnam.vn (nguồn Báo Pháp Luật Việt Nam)",
+      "source_type": "Cổng thông tin đối ngoại & báo chí chính thống",
+      "url": "https://www.vietnam.vn/that-phu-co-mieu-bieu-tuong-giao-thoa-van-hoa-viet-hoa",
+      "url_note": "Bài viết và chùm ảnh kiến trúc, hiện vật, lễ hội Chùa Ông Cù lao Phố.",
+      "published_date": "2025-12-03",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh Tiền điện Thất Phủ Cổ Miếu (IMG-03)",
+        "Ảnh mái ngói âm dương và phù điêu gốm Cây Mai (IMG-05)",
+        "Ảnh Lâu thuyền chạm khắc gỗ thếp vàng năm 1894 (IMG-06)",
+        "Ảnh Lễ Nghinh thần xuất du đường bộ (IMG-08)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Vietnam.vn / Báo Pháp Luật Việt Nam."
+    },
+    {
+      "source_id": "SRC-21",
+      "title": "Chùm ảnh: Rực rỡ phúc khí cầu mang nguyện ước hạnh phúc, bình an tại Lễ hội Chùa Ông ở Cù lao Phố",
+      "author_or_agency": "Báo Đồng Nai — Lò Văn Hợp",
+      "source_type": "Báo chí chính thống địa phương",
+      "url": "https://baodongnai.com.vn/chum-anh-ruc-ro-phuc-khi-cau-mang-nguyen-uoc-hanh-phuc-binh-an-tai-le-hoi-chua-ong-o-cu-lao-pho-54100.html",
+      "url_note": "Phóng sự ảnh nghi thức thả phúc khí cầu trong Lễ hội Chùa Ông 2025.",
+      "published_date": "2025-02-10",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh nghi thức thả phúc khí cầu tại sân Chùa Ông Cù lao Phố (IMG-09)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Đồng Nai."
+    },
+    {
+      "source_id": "SRC-22",
+      "title": "Chùm ảnh: Hoa đăng lung linh, huyền ảo trên sông Đồng Nai trong ngày kết Lễ hội Chùa Ông",
+      "author_or_agency": "Báo Đồng Nai — Lò Văn Hợp",
+      "source_type": "Báo chí chính thống địa phương",
+      "url": "https://baodongnai.com.vn/chum-anh-hoa-dang-lung-linh-huyen-ao-tren-song-dong-nai-trong-ngay-ket-le-hoi-chua-ong-58410.html",
+      "url_note": "Phóng sự ảnh nghi thức thả hoa đăng trên sông Đồng Nai tối 13 tháng Giêng (10/02/2025).",
+      "published_date": "2025-02-10",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh thả hoa đăng trên sông Đồng Nai ngày kết Lễ hội Chùa Ông (IMG-10)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Đồng Nai."
     }
   ],
   "research_notes": {
@@ -2069,9 +2254,9 @@
   "field_verification_checklist": [
     {
       "id": "FVC-01",
-      "priority": "high",
-      "target": "Ảnh thực địa Chùa Ông (Thất Phủ Cổ Miếu) Cù lao Phố",
-      "action": "Liên hệ Ban Trị sự để xin phép chụp ảnh Cổng Tam quan, mái gốm Cây Mai 1894, Tiền điện – Võ ca, Sân Thiên tỉnh, Chính điện, Hậu điện và lễ hội nhằm thay thế các mục IMG-REQ-01 đến IMG-REQ-05."
+      "priority": "medium",
+      "target": "Bổ sung ảnh thực địa góc chi tiết còn lại của Chùa Ông (Thất Phủ Cổ Miếu)",
+      "action": "Đã tích hợp 10 ảnh xác thực từ cổng thông tin phường Trấn Biên, Báo Đồng Nai, Dân Việt và Vietnam.vn (IMG-01 đến IMG-10). Khi khảo sát thực địa, có thể xin phép Ban Trị sự chụp bổ sung khoảng Sân Thiên tỉnh hoặc cận cảnh bia ký trùng tu."
     },
     {
       "id": "FVC-02",

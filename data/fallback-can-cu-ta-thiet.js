@@ -1,4 +1,3 @@
-/* Dữ liệu nhúng sẵn – TỰ SINH từ data/di-tich/can-cu-ta-thiet.json bằng tools/build-fallback.ps1. Đừng sửa tay. */
 window.FALLBACK_HERITAGE_DATA_BY_ID = window.FALLBACK_HERITAGE_DATA_BY_ID || {};
 window.FALLBACK_HERITAGE_DATA_BY_ID["can-cu-ta-thiet"] = {
   "schema_version": "2.0",

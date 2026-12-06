@@ -1152,6 +1152,96 @@
   "gallery": [
     {
       "id": "IMG-01",
+      "category": "Ảnh toàn cảnh",
+      "title": "Toàn cảnh lối vào Di tích lịch sử quốc gia Sóc Bom Bo từ trên cao",
+      "description": "Góc nhìn toàn cảnh từ trên cao khu vực lối vào Di tích lịch sử quốc gia Sóc Bom Bo tại xã Bom Bo, thành phố Đồng Nai với biểu trưng chữ nổi, cổng chào truyền thống và không gian đồi núi xanh bao quanh.",
+      "related_architecture_ids": [
+        "ARCH-01",
+        "ARCH-03"
+      ],
+      "image_content": "Toàn cảnh lối vào, cổng chào và cảnh quan đồi núi Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo nhìn từ trên cao.",
+      "url": "https://images2.thanhnien.vn/528068263637045248/2026/11/24/tnw-soc-bom-bo-3-17955218148431552584546.jpg",
+      "source_name": "Báo Thanh Niên",
+      "source_url": "https://thanhnien.vn/ron-rang-le-hoi-tren-soc-bom-bo-trong-ngay-van-hoa-viet-nam-185261124220855867.htm",
+      "author": "Hoàng Giáp",
+      "license": "Tư liệu báo chí Báo Thanh Niên (thanhnien.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1280x720",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ Báo Thanh Niên (tác giả Hoàng Giáp), ghi rõ nguồn và tác giả khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-18"
+      ]
+    },
+    {
+      "id": "IMG-02",
+      "category": "Ảnh toàn cảnh",
+      "title": "Sân lễ hội và Nhà đón tiếp – phòng trưng bày Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo",
+      "description": "Toàn cảnh sân lễ hội rộng lớn lát đá dẫn vào tòa nhà đón tiếp và phòng trưng bày chính của Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo.",
+      "related_architecture_ids": [
+        "ARCH-01",
+        "ARCH-03"
+      ],
+      "image_content": "Sân lễ hội ngoài trời và mặt chính Nhà đón tiếp – Phòng trưng bày Sóc Bom Bo.",
+      "url": "https://images2.thanhnien.vn/528068263637045248/2026/6/24/soc-bom-bo-1782302600773678202977.jpg",
+      "source_name": "Báo Thanh Niên",
+      "source_url": "https://thanhnien.vn/di-tich-lich-su-soc-bom-bo-la-di-tich-quoc-gia-185260624191507495.htm",
+      "author": "Hoàng Giáp",
+      "license": "Tư liệu báo chí Báo Thanh Niên (thanhnien.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2560x1437",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Báo Thanh Niên (tác giả Hoàng Giáp), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-19"
+      ]
+    },
+    {
+      "id": "IMG-03",
+      "category": "Ảnh từng công trình",
+      "title": "Cổng chào Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo",
+      "description": "Cổng chào kiến trúc mái truyền thống nổi bật với biển tên 'Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo' tại lối vào khu di tích.",
+      "related_architecture_ids": [
+        "ARCH-01"
+      ],
+      "image_content": "Cổng chào mái truyền thống và biển tên Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo.",
+      "url": "https://images2.thanhnien.vn/528068263637045248/2024/11/9/16-1731138514086285255693.jpg",
+      "source_name": "Báo Thanh Niên",
+      "source_url": "https://thanhnien.vn/hang-ngan-du-khach-hoa-cung-khong-khi-le-hoi-cua-dong-bao-soc-bom-bo-185241109151959722.htm",
+      "author": "Hoàng Giáp",
+      "license": "Tư liệu báo chí Báo Thanh Niên (thanhnien.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2126x1535",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Báo Thanh Niên (tác giả Hoàng Giáp), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-20"
+      ]
+    },
+    {
+      "id": "IMG-04",
+      "category": "Ảnh từng công trình",
+      "title": "Khu công trình nhà dài truyền thống dân tộc S'tiêng tại Di tích Sóc Bom Bo",
+      "description": "Ngôi nhà dài truyền thống mái dốc lợp lá của đồng bào S'tiêng cùng các nghệ nhân trình diễn cồng chiêng tại Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo.",
+      "related_architecture_ids": [
+        "ARCH-02"
+      ],
+      "image_content": "Nhà dài truyền thống dân tộc S'tiêng với mái lá dốc lớn và hoạt động diễn tấu cồng chiêng phía trước.",
+      "url": "https://file3.qdnd.vn/data/images/0/2025/09/12/upload_2237/bom%20bo.jpg?dpi=150&quality=100&w=870",
+      "source_name": "Báo Quân đội nhân dân",
+      "source_url": "https://www.qdnd.vn/van-hoa/doi-song/soc-bom-bo-duoc-cong-nhan-la-di-tich-lich-su-cap-quoc-gia-845876",
+      "author": "TTXVN",
+      "license": "Tư liệu báo chí Báo Quân đội nhân dân / TTXVN / ghi nguồn khi sử dụng",
+      "resolution": "665x499",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh tư liệu từ Báo Quân đội nhân dân (nguồn TTXVN), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-22"
+      ]
+    },
+    {
+      "id": "IMG-05",
       "category": "Ảnh từng công trình",
       "title": "Tượng Anh hùng Lực lượng vũ trang nhân dân Điểu Ong tại Khu bảo tồn Sóc Bom Bo",
       "description": "Ảnh chụp tượng Anh hùng Lực lượng vũ trang nhân dân Điểu Ong (1939–1969) trong khuôn viên Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo ngày 02/02/2017.",
@@ -1173,99 +1263,115 @@
       ]
     },
     {
-      "id": "IMG-REQ-01",
-      "category": "Ảnh từng công trình",
-      "title": "Ảnh Cổng chào và Nhà đón tiếp – Phòng trưng bày Sóc Bom Bo",
-      "description": "Cần chụp thực địa hoặc sưu tầm ảnh có bản quyền rõ ràng khu vực cổng chào và không gian trưng bày tư liệu tại Nhà đón tiếp.",
+      "id": "IMG-06",
+      "category": "Ảnh hiện vật",
+      "title": "Không gian trưng bày hiện vật lịch sử tại Khu bảo tồn Sóc Bom Bo",
+      "description": "Các cựu chiến binh tham quan tủ trưng bày hiện vật kháng chiến, cối chày giã gạo và tư liệu lịch sử bên trong nhà trưng bày Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo.",
       "related_architecture_ids": [
         "ARCH-01"
       ],
-      "image_content": "Toàn cảnh cổng chào lối vào Khu bảo tồn và tủ trưng bày ảnh tư liệu kháng chiến, hiện vật S'tiêng.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Cần chụp thực địa khi triển khai gắn thẻ NFC/QR hoặc xin cấp phép ảnh từ đơn vị quản lý di tích; không dùng ảnh minh họa từ điểm du lịch khác.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "image_content": "Không gian nội thất phòng trưng bày với tủ kính chứa hiện vật kháng chiến và ảnh tư liệu Sóc Bom Bo.",
+      "url": "https://images2.thanhnien.vn/528068263637045248/2024/11/9/bu-dang-2-1731138490721407066343.jpg",
+      "source_name": "Báo Thanh Niên",
+      "source_url": "https://thanhnien.vn/hang-ngan-du-khach-hoa-cung-khong-khi-le-hoi-cua-dong-bao-soc-bom-bo-185241109151959722.htm",
+      "author": "Hoàng Giáp",
+      "license": "Tư liệu báo chí Báo Thanh Niên (thanhnien.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2560x1707",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Báo Thanh Niên (tác giả Hoàng Giáp), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-20"
+      ]
     },
     {
-      "id": "IMG-REQ-02",
-      "category": "Ảnh từng công trình",
-      "title": "Ảnh Nhà dài truyền thống đồng bào S'tiêng nhánh Bù Lơ",
-      "description": "Cần bổ sung ảnh ngoại thất toàn cảnh và nội thất (bếp lửa, gùi, ché rượu cần) của Nhà dài truyền thống tại Sóc Bom Bo.",
-      "related_architecture_ids": [
-        "ARCH-02"
-      ],
-      "image_content": "Kiến trúc nhà dài truyền thống nhánh Bù Lơ với phần mái dốc lớn và không gian sinh hoạt bên trong.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Cần chụp đúng công trình Nhà dài tại Khu bảo tồn Sóc Bom Bo (tránh dùng nhầm ảnh nhà dài Tây Nguyên ở địa phương khác).",
-      "verification_status": "field_verification_required",
-      "source_ids": []
-    },
-    {
-      "id": "IMG-REQ-03",
-      "category": "Ảnh toàn cảnh",
-      "title": "Ảnh Sân lễ hội, Cụm tượng Giã gạo nuôi quân và Khu trải nghiệm cối chày đôi",
-      "description": "Cần ảnh chụp toàn cảnh Sân lễ hội, cụm tượng mỹ thuật tái hiện đồng bào S'tiêng giã gạo bên ánh lửa và khu cối gỗ khoét ruột.",
-      "related_architecture_ids": [
-        "ARCH-03"
-      ],
-      "image_content": "Sân lễ hội ngoài trời thuộc Khu vực bảo vệ I cùng cụm tượng giã gạo nuôi quân và cụm tượng lễ hội truyền thống.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Chụp thực địa cả góc toàn cảnh sân lễ hội lẫn cận cảnh lòng cối gỗ và chày đôi.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
-    },
-    {
-      "id": "IMG-REQ-04",
+      "id": "IMG-07",
       "category": "Ảnh hiện vật",
-      "title": "Ảnh Bộ đàn đá 20 tấn (20 thanh) và Bộ cồng chiêng 12 chiếc (>3.500 kg)",
-      "description": "Cần bổ sung ảnh cận cảnh giàn đàn đá 20 thanh của nghệ nhân Trương Đình Chiếu và bộ 12 cồng chiêng bằng đồng đỏ – thiếc.",
+      "title": "Bộ đàn đá 20 tấn lớn nhất Việt Nam tại Khu bảo tồn Sóc Bom Bo",
+      "description": "Bộ đàn đá kỷ lục Việt Nam gồm 20 thanh đá lớn (tổng trọng lượng 20 tấn; thanh nhẹ nhất 250 kg, nặng nhất 400 kg) được trưng bày tại Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo.",
       "related_architecture_ids": [
         "ARCH-04"
       ],
-      "image_content": "Toàn bộ giàn đàn đá 20 thanh nặng 20 tấn và hệ giá treo 12 chiếc cồng chiêng cỡ lớn.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Chụp kèm bảng thông số kỷ lục (nếu có tại hiện trường) để đối chiếu cho học sinh.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "image_content": "Toàn bộ giàn đàn đá 20 thanh nặng 20 tấn trưng bày ngoài trời tại Khu bảo tồn Sóc Bom Bo.",
+      "url": "https://images2.thanhnien.vn/528068263637045248/2024/11/10/hinh-1-1731249844310403273988.jpg",
+      "source_name": "Báo Thanh Niên",
+      "source_url": "https://thanhnien.vn/binh-phuoc-cong-bo-bo-dan-da-va-bo-cong-chieng-lon-nhat-viet-nam-185241110220234899.htm",
+      "author": "Hoàng Giáp",
+      "license": "Tư liệu báo chí Báo Thanh Niên (thanhnien.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2560x1439",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Báo Thanh Niên (tác giả Hoàng Giáp), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-21"
+      ]
     },
     {
-      "id": "IMG-REQ-05",
+      "id": "IMG-08",
+      "category": "Ảnh hiện vật",
+      "title": "Bộ cồng chiêng lớn nhất Việt Nam (hơn 3,5 tấn) tại Sóc Bom Bo",
+      "description": "Các thiếu nữ S'tiêng trong trang phục thổ cẩm truyền thống đứng bên bộ cồng chiêng 12 chiếc chế tác bằng đồng đỏ và thiếc nặng hơn 3.500 kg đạt kỷ lục Việt Nam tại Sóc Bom Bo.",
+      "related_architecture_ids": [
+        "ARCH-04"
+      ],
+      "image_content": "Hệ giá treo bộ cồng chiêng cỡ lớn hơn 3,5 tấn cùng thiếu nữ dân tộc S'tiêng tại Sóc Bom Bo.",
+      "url": "https://images2.thanhnien.vn/528068263637045248/2024/11/10/hinh-11-17312498447841309291483.jpg",
+      "source_name": "Báo Thanh Niên",
+      "source_url": "https://thanhnien.vn/binh-phuoc-cong-bo-bo-dan-da-va-bo-cong-chieng-lon-nhat-viet-nam-185241110220234899.htm",
+      "author": "Hoàng Giáp",
+      "license": "Tư liệu báo chí Báo Thanh Niên (thanhnien.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2560x1439",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Báo Thanh Niên (tác giả Hoàng Giáp), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-21"
+      ]
+    },
+    {
+      "id": "IMG-09",
       "category": "Ảnh hoạt động văn hóa",
-      "title": "Ảnh Khu làng nghề truyền thống S'tiêng (dệt thổ cẩm, đan lát, rượu cần)",
-      "description": "Cần ảnh thực tế các gian làng nghề dệt thổ cẩm, đan gùi mây tre và chế biến ẩm thực truyền thống S'tiêng tại Khu bảo tồn.",
+      "title": "Hội thi giã gạo chày đôi tái hiện truyền thống giã gạo nuôi quân trên Sóc Bom Bo",
+      "description": "Đồng bào S'tiêng trong trang phục thổ cẩm truyền thống tham gia hội thi giã gạo bằng cối gỗ khoét ruột và chày đôi trước khu nhà dài tại Khu bảo tồn Sóc Bom Bo.",
+      "related_architecture_ids": [
+        "ARCH-02",
+        "ARCH-03"
+      ],
+      "image_content": "Hoạt động giã gạo bằng cối gỗ và chày đôi tái hiện khí thế 'Tiếng chày trên Sóc Bom Bo'.",
+      "url": "https://images2.thanhnien.vn/528068263637045248/2024/11/10/giax-gao2-1731249636055329449173.jpg",
+      "source_name": "Báo Thanh Niên",
+      "source_url": "https://thanhnien.vn/binh-phuoc-cong-bo-bo-dan-da-va-bo-cong-chieng-lon-nhat-viet-nam-185241110220234899.htm",
+      "author": "Hoàng Giáp",
+      "license": "Tư liệu báo chí Báo Thanh Niên (thanhnien.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2560x1440",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Báo Thanh Niên (tác giả Hoàng Giáp), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-21"
+      ]
+    },
+    {
+      "id": "IMG-10",
+      "category": "Ảnh hoạt động văn hóa",
+      "title": "Dệt thổ cẩm truyền thống của đồng bào dân tộc S'tiêng tại Sóc Bom Bo",
+      "description": "Nghệ nhân và phụ nữ S'tiêng trình diễn kỹ thuật dệt thổ cẩm truyền thống trên khung cửi thủ công tại khu làng nghề Di tích lịch sử quốc gia Sóc Bom Bo (xã Bom Bo, thành phố Đồng Nai).",
       "related_architecture_ids": [
         "ARCH-06"
       ],
-      "image_content": "Khung cửi dệt thổ cẩm, sản phẩm mây tre đan và ché rượu cần tại khu làng nghề Sóc Bom Bo.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Khi chụp có nghệ nhân hoặc người dân địa phương cần xin phép trực tiếp trước khi công bố.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "image_content": "Khung cửi dệt thổ cẩm thủ công và sản phẩm hoa văn truyền thống của đồng bào S'tiêng tại Sóc Bom Bo.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202611/medium/a1_17253424_18104524.webp",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/soc-bom-bo-ron-rang-huong-ung-tuan-van-hoa-dai-doan-ket-dong-nai-2026-173117.html",
+      "author": "Ngọc Liên",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1024x681",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ Báo Đồng Nai (tác giả Ngọc Liên), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-23"
+      ]
     }
   ],
   "quiz": {
@@ -1984,6 +2090,99 @@
       ],
       "reliability_level": "low_secondary_requires_field_check",
       "notes": "Chỉ dùng ở mức tham khảo có gắn nhãn field_verification_required."
+    },
+    {
+      "source_id": "SRC-18",
+      "title": "Rộn ràng lễ hội trên Sóc Bom Bo trong Ngày văn hóa Việt Nam",
+      "author_or_agency": "Báo Thanh Niên — Hoàng Giáp",
+      "source_type": "Báo chí chính thống",
+      "url": "https://thanhnien.vn/ron-rang-le-hoi-tren-soc-bom-bo-trong-ngay-van-hoa-viet-nam-185261124220855867.htm",
+      "url_note": "Bài viết và ảnh toàn cảnh từ trên cao lối vào Di tích lịch sử quốc gia Sóc Bom Bo.",
+      "published_date": "2026-11-24",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh toàn cảnh lối vào Di tích lịch sử quốc gia Sóc Bom Bo từ trên cao (IMG-01)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Thanh Niên."
+    },
+    {
+      "source_id": "SRC-19",
+      "title": "Di tích lịch sử Sóc Bom Bo là Di tích quốc gia",
+      "author_or_agency": "Báo Thanh Niên — Hoàng Giáp",
+      "source_type": "Báo chí chính thống",
+      "url": "https://thanhnien.vn/di-tich-lich-su-soc-bom-bo-la-di-tich-quoc-gia-185260624191507495.htm",
+      "url_note": "Bài viết và ảnh toàn cảnh sân lễ hội, Nhà đón tiếp – Phòng trưng bày Sóc Bom Bo.",
+      "published_date": "2026-06-24",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh Sân lễ hội và Nhà đón tiếp – phòng trưng bày Sóc Bom Bo (IMG-02)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Thanh Niên."
+    },
+    {
+      "source_id": "SRC-20",
+      "title": "Hàng ngàn du khách hòa cùng không khí lễ hội của đồng bào Sóc Bom Bo",
+      "author_or_agency": "Báo Thanh Niên — Hoàng Giáp",
+      "source_type": "Báo chí chính thống",
+      "url": "https://thanhnien.vn/hang-ngan-du-khach-hoa-cung-khong-khi-le-hoi-cua-dong-bao-soc-bom-bo-185241109151959722.htm",
+      "url_note": "Phóng sự ảnh về cổng chào, không gian trưng bày hiện vật và lễ hội tại Khu bảo tồn Sóc Bom Bo.",
+      "published_date": "2024-11-09",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh Cổng chào Khu bảo tồn văn hóa dân tộc S'tiêng Sóc Bom Bo (IMG-03)",
+        "Ảnh không gian trưng bày hiện vật lịch sử tại Khu bảo tồn Sóc Bom Bo (IMG-06)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Thanh Niên."
+    },
+    {
+      "source_id": "SRC-21",
+      "title": "Công bố bộ đàn đá và bộ cồng chiêng lớn nhất Việt Nam tại Sóc Bom Bo",
+      "author_or_agency": "Báo Thanh Niên — Hoàng Giáp",
+      "source_type": "Báo chí chính thống",
+      "url": "https://thanhnien.vn/binh-phuoc-cong-bo-bo-dan-da-va-bo-cong-chieng-lon-nhat-viet-nam-185241110220234899.htm",
+      "url_note": "Bài viết và chùm ảnh công bố kỷ lục Việt Nam cho Bộ đàn đá 20 tấn, Bộ cồng chiêng hơn 3,5 tấn và hội thi giã gạo chày đôi.",
+      "published_date": "2024-11-10",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh Bộ đàn đá 20 tấn lớn nhất Việt Nam (IMG-07)",
+        "Ảnh Bộ cồng chiêng lớn nhất Việt Nam >3,5 tấn (IMG-08)",
+        "Ảnh Hội thi giã gạo chày đôi trên Sóc Bom Bo (IMG-09)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Thanh Niên."
+    },
+    {
+      "source_id": "SRC-22",
+      "title": "Sóc Bom Bo được công nhận là Di tích lịch sử cấp quốc gia",
+      "author_or_agency": "Báo Quân đội nhân dân (nguồn TTXVN)",
+      "source_type": "Báo chí chính thống & Thông tấn xã nhà nước",
+      "url": "https://www.qdnd.vn/van-hoa/doi-song/soc-bom-bo-duoc-cong-nhan-la-di-tich-lich-su-cap-quoc-gia-845876",
+      "url_note": "Tin và ảnh Nhà dài truyền thống dân tộc S'tiêng tại Di tích Sóc Bom Bo.",
+      "published_date": "2025-09-12",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh khu công trình nhà dài truyền thống dân tộc S'tiêng tại Sóc Bom Bo (IMG-04)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Quân đội nhân dân / TTXVN."
+    },
+    {
+      "source_id": "SRC-23",
+      "title": "Sóc Bom Bo rộn ràng hưởng ứng Tuần Văn hóa Đại đoàn kết Đồng Nai 2026",
+      "author_or_agency": "Báo Đồng Nai — Ngọc Liên",
+      "source_type": "Báo chí chính thống địa phương",
+      "url": "https://baodongnai.com.vn/soc-bom-bo-ron-rang-huong-ung-tuan-van-hoa-dai-doan-ket-dong-nai-2026-173117.html",
+      "url_note": "Bài viết và ảnh hoạt động dệt thổ cẩm truyền thống đồng bào S'tiêng tại Sóc Bom Bo năm 2026.",
+      "published_date": "2026-11",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh dệt thổ cẩm truyền thống của đồng bào S'tiêng tại Sóc Bom Bo (IMG-10)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Đồng Nai."
     }
   ],
   "research_notes": {
@@ -2041,9 +2240,9 @@
     },
     {
       "id": "FVC-03",
-      "priority": "high",
-      "target": "Chụp 5 nhóm ảnh thực địa thay thế các mục IMG-REQ-01 đến IMG-REQ-05",
-      "action": "Chụp ảnh chuẩn bản quyền cho Cổng chào & Nhà đón tiếp, Nhà dài nhánh Bù Lơ, Sân lễ hội & Cụm tượng giã gạo/cối chày đôi, Bộ đàn đá 20 tấn & Bộ cồng chiêng 12 chiếc, và Khu làng nghề."
+      "priority": "medium",
+      "target": "Bổ sung ảnh thực địa góc chi tiết còn lại tại Khu bảo tồn Sóc Bom Bo",
+      "action": "Đã tích hợp 10 ảnh xác thực từ Báo Thanh Niên, Báo Quân đội nhân dân, Báo Đồng Nai và Wikimedia Commons (IMG-01 đến IMG-10). Khi khảo sát thực địa, có thể chụp bổ sung nội thất Nhà dài nhánh Bù Lơ, bảng thông số kỷ lục và cụm tượng giã gạo nuôi quân."
     },
     {
       "id": "FVC-04",

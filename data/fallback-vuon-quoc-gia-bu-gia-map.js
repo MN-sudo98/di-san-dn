@@ -1,4 +1,3 @@
-/* Dữ liệu nhúng sẵn – TỰ SINH từ data/di-tich/vuon-quoc-gia-bu-gia-map.json bằng tools/build-fallback.mjs. Đừng sửa tay. */
 window.FALLBACK_HERITAGE_DATA_BY_ID = window.FALLBACK_HERITAGE_DATA_BY_ID || {};
 window.FALLBACK_HERITAGE_DATA_BY_ID["vuon-quoc-gia-bu-gia-map"] = {
   "schema_version": "2.0",

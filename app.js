@@ -1,22 +1,12 @@
-/* =====================================================================
-   KHUNG MẪU DI SẢN SỐ – đọc dữ liệu chuẩn JSON schema v2.0
-   Dùng chung cho mọi thẻ NFC:  index.html?id=<tên-file-json-không-có-đuôi>
-   Ví dụ:  index.html?id=tran-bien-heritage-v2   →  data/di-tich/tran-bien-heritage-v2.json
-   Chỉ dùng JavaScript thuần, không phụ thuộc thư viện.
-   ===================================================================== */
 (function () {
   'use strict';
 
-  /* ---------------------------------------------------------------
-     0. CẤU HÌNH
-     --------------------------------------------------------------- */
   var CONFIG = {
-    DEFAULT_ID: 'tran-bien-heritage-v2',        // id mặc định khi URL không có ?id=
+    DEFAULT_ID: 'tran-bien-heritage-v2',
     DATA_DIR: 'data/di-tich/',
-    // Bí danh id → tên file (để các thẻ NFC cũ/ngắn vẫn chạy)
     ALIASES: { 'van-mieu-tran-bien': 'tran-bien-heritage-v2' },
     BADGE_NAME: 'Công dân số Thành phố Đồng Nai',
-    MIN_NOTE_LENGTH: 10                         // ghi chú thực địa tối thiểu để được tính điểm
+    MIN_NOTE_LENGTH: 10
   };
 
   var VSTATUS = {
@@ -46,9 +36,6 @@
     scale:    '<path d="M12 4v16M6 20h12M5 8h14"/><path d="M5 8l-2.5 6a3 3 0 0 0 5 0L5 8zM19 8l-2.5 6a3 3 0 0 0 5 0L19 8z"/>'
   };
 
-  /* ---------------------------------------------------------------
-     1. TIỆN ÍCH
-     --------------------------------------------------------------- */
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var ESC_MAP = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -86,7 +73,7 @@
     try {
       if (val === undefined) { var raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : null; }
       localStorage.setItem(key, JSON.stringify(val));
-    } catch (e) { /* localStorage có thể bị chặn – bỏ qua */ }
+    } catch (e) {  }
     return null;
   }
   function toast(msg) {
@@ -97,7 +84,6 @@
     toast._t = setTimeout(function () { t.classList.remove('is-show'); }, 2600);
   }
 
-  /** Tách văn bản thành câu (không cắt ở số thập phân như 1.000 hay 18.5). */
   function splitSentences(text) {
     var clean = String(text || '').replace(/\s+/g, ' ').trim();
     if (!clean) return [];
@@ -112,7 +98,6 @@
     if (start < clean.length) out.push(clean.slice(start).trim());
     return out.filter(Boolean);
   }
-  /** Chia nhỏ thành các đoạn ≤ ~200 ký tự để Web Speech API đọc ổn định. */
   function speechChunks(text) {
     var base = splitSentences(text), merged = [];
     base.forEach(function (s) {
@@ -134,7 +119,6 @@
     return out;
   }
 
-  /** Ảnh Wikimedia: ưu tiên bản thu nhỏ cho nhẹ 4G; lỗi thì quay về ảnh gốc. */
   function wmThumb(url, w) {
     var m = /^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons)\/([0-9a-f]\/[0-9a-f]{2})\/([^\/?#]+)$/i.exec(url || '');
     if (!m) return url;
@@ -145,9 +129,6 @@
     return m ? 'https://creativecommons.org/licenses/' + m[1].toLowerCase() + '/' + m[2] + '/' : '';
   }
 
-  /* ---------------------------------------------------------------
-     2. HUY HIỆU TRẠNG THÁI XÁC MINH & THAM CHIẾU NGUỒN
-     --------------------------------------------------------------- */
   function vBadge(status, extraCls) {
     var v = VSTATUS[status];
     if (!v) return '';
@@ -167,9 +148,6 @@
     return (b || s) ? '<div class="meta-row">' + b + s + '</div>' : '';
   }
 
-  /* ---------------------------------------------------------------
-     3. TRẠNG THÁI TOÀN CỤC
-     --------------------------------------------------------------- */
   var state = {
     data: null, id: '', origin: '',
     tabs: [], tab: 'overview',
@@ -182,9 +160,6 @@
     fvc: {}
   };
 
-  /* ---------------------------------------------------------------
-     4. NẠP DỮ LIỆU (fetch ưu tiên → fallback nhúng sẵn cho file://)
-     --------------------------------------------------------------- */
   function loadData() {
     var params = new URLSearchParams(location.search);
     var rawId = params.get('id');
@@ -201,7 +176,6 @@
     if (!/^[A-Za-z0-9._-]{1,80}$/.test(requested) || requested.indexOf('..') > -1) {
       return Promise.reject(new Error('invalid-id'));
     }
-    // Mở trực tiếp từ ổ đĩa (file://): trình duyệt chặn fetch() JSON → dùng ngay dữ liệu nhúng sẵn, không gọi fetch để console sạch lỗi CORS.
     if (location.protocol === 'file:' || typeof fetch !== 'function') {
       try { return Promise.resolve(useFallback('file-protocol')); } catch (e) { return Promise.reject(e); }
     }
@@ -213,7 +187,6 @@
       })
       .then(function (data) { state.origin = 'network'; return data; })
       .catch(function (err) {
-        // file:// → fetch bị chặn (CORS); mất mạng/404 → thử dữ liệu nhúng sẵn
         return useFallback(err && err.message || 'fetch-failed');
       });
   }
@@ -239,9 +212,6 @@
     document.title = 'Không tải được hồ sơ | Di sản số';
   }
 
-  /* ---------------------------------------------------------------
-     5. HERO
-     --------------------------------------------------------------- */
   function isMemorial() { return state.id === 'mo-tap-the-3000-nguoi'; }
   function isMountain() { return state.id === 'nui-ba-ra'; }
   function isTaThiet() { return state.id === 'can-cu-ta-thiet'; }
@@ -249,10 +219,9 @@
   function isChuaChan() { return state.id === 'nui-chua-chan'; }
   function isHoTriAn() { return state.id === 'ho-tri-an'; }
   function isTanHiep() { return state.id === 'nha-lao-tan-hiep'; }
+  function isSocBomBo() { return state.id === 'soc-bom-bo'; }
+  function isChuaOng() { return state.id === 'chua-ong'; }
 
-  /* ---------------------------------------------------------------
-     5A. HỆ THỐNG HUY HIỆU RIÊNG CHO TỪNG TRANG DI SẢN
-     --------------------------------------------------------------- */
   var BADGES = {
     'tran-bien-heritage-v2': {
       name: 'Sứ giả Văn hiến Trấn Biên',
@@ -547,6 +516,8 @@
       (isMountain() ? '<p class="hero__addr">Bơnom Brah – Ngọn núi Thần</p>' : '') +
       (isChuaChan() ? '<p class="hero__addr hero__sub">Núi Gia Lào · Đệ nhị thiên sơn (~837 m)</p>' : '') +
       (isHoTriAn() ? '<p class="hero__addr hero__sub">Sông Đồng Nai · 400 MW (+200 MW mở rộng) · Hồ ~323 km²</p>' : '') +
+      (isSocBomBo() ? '<p class="hero__addr hero__sub">Khu bảo tồn 113,4 ha · Đàn đá 20 tấn · Cồng chiêng &gt;3.500 kg</p>' : '') +
+      (isChuaOng() ? '<p class="hero__addr hero__sub">Khởi dựng 1684 tại Cù lao Phố · Lễ hội Chùa Ông: Di sản phi vật thể quốc gia (2023)</p>' : '') +
       (isHoTriAn() ? '<p class="hero__addr">Phường Trị An &amp; 8 xã ven hồ, thành phố Đồng Nai</p>' : (has(cl.full_address) ? '<p class="hero__addr">' + esc(cl.full_address) + '</p>' : '')) +
       (isMountain() ? '<p class="hero__seal"><span class="seal">Di tích cấp Quốc gia (1995) • Cao thứ 3 Nam Bộ (723–736 m)</span></p>' : '') +
       (badgeText && !isMountain() ? '<p class="hero__seal"><span class="seal"><span aria-hidden="true">★</span> ' + esc(badgeText) + '</span></p>' : '') +
@@ -561,9 +532,6 @@
     document.title = name + ' | ' + (md.project_name || 'Di sản số và văn hóa số');
   }
 
-  /* ---------------------------------------------------------------
-     6. KHỐI ĐỊNH DANH HÀNH CHÍNH 3 MỐC
-     --------------------------------------------------------------- */
   function shortPeriod(p, i) {
     var m = /(\d{2}\/\d{2}\/\d{4})/.exec(p || '');
     if (!m) return p || ('Mốc ' + (i + 1));
@@ -647,9 +615,6 @@
     openModal({ kicker: 'Căn cứ pháp lý', title: 'Biến đổi địa giới hành chính', html: html });
   }
 
-  /* ---------------------------------------------------------------
-     7. TAB 1 – TỔNG QUAN & LỊCH SỬ
-     --------------------------------------------------------------- */
   var INTRO_LEVELS = [
     ['ultra_short', 'Siêu ngắn 1 phút'],
     ['website_intro', 'Giới thiệu'],
@@ -730,6 +695,22 @@
         '<div class="hydro-stat"><span class="hydro-stat__k">Sinh thái &amp; Hạ du</span><strong>Đảo Ó – Đồng Trường</strong><small>Cắt lũ, đẩy mặn, cấp nước cho Nam Bộ</small></div>' +
         '</section>';
     }
+    if (isSocBomBo()) {
+      html += '<section class="bombo-summary" aria-label="Thông số nổi bật Di tích Sóc Bom Bo">' +
+        '<div class="bombo-stat"><span class="bombo-stat__k">Khu bảo tồn &amp; Di tích</span><strong>113,4 ha</strong><small>Vùng bảo vệ di tích 17.041,2 m² (QĐ 3241/2025)</small></div>' +
+        '<div class="bombo-stat"><span class="bombo-stat__k">Bộ đàn đá kỷ lục</span><strong>20 thanh · 20 tấn</strong><small>Nghệ nhân Trương Đình Chiếu (250–400 kg/thanh)</small></div>' +
+        '<div class="bombo-stat"><span class="bombo-stat__k">Bộ cồng chiêng lớn</span><strong>12 chiếc · &gt;3.500 kg</strong><small>Chế tác đồng đỏ &amp; thiếc · Âm vang S\'tiêng</small></div>' +
+        '<div class="bombo-stat"><span class="bombo-stat__k">Huyền thoại 1965</span><strong>Nhịp chày đôi</strong><small>Đuốc lồ ô giã gạo · Ca khúc Xuân Hồng (1966)</small></div>' +
+        '</section>';
+    }
+    if (isChuaOng()) {
+      html += '<section class="temple-summary" aria-label="Thông số nổi bật Chùa Ông (Thất Phủ Cổ Miếu)">' +
+        '<div class="temple-stat"><span class="temple-stat__k">Khởi dựng</span><strong>Năm 1684</strong><small>Ngôi miếu Hoa cổ nhất Nam Bộ tại Cù lao Phố</small></div>' +
+        '<div class="temple-stat"><span class="temple-stat__k">Mỹ thuật 1894</span><strong>Gốm Cây Mai</strong><small>Lò Bửu Nguyên &amp; điêu khắc đá xanh Bửu Long</small></div>' +
+        '<div class="temple-stat"><span class="temple-stat__k">Di tích Quốc gia</span><strong>Năm 2001</strong><small>QĐ 04/2001/QĐ-BVHTT · Kiến trúc tứ hợp viện</small></div>' +
+        '<div class="temple-stat"><span class="temple-stat__k">Di sản phi vật thể</span><strong>Lễ hội 2023</strong><small>Mùng 10–13 tháng Giêng · QĐ 3440/QĐ-BVHTTDL</small></div>' +
+        '</section>';
+    }
     if (levels.length) {
       html += '<section class="block"><h2 class="block__title">Đọc theo mức bạn muốn</h2>' +
         '<div class="seg" role="group" aria-label="Mức đọc">' + levels.map(function (l) {
@@ -752,9 +733,6 @@
     $('#panel-overview').innerHTML = html;
   }
 
-  /* ---------------------------------------------------------------
-     8. TAB 2 – HÀNH TRÌNH & KIẾN TRÚC
-     --------------------------------------------------------------- */
   var LC_DEFS = [
     ['observe', 'Quan sát', 'observe'],
     ['compare', 'So sánh', 'compare'],
@@ -808,7 +786,6 @@
       '</div></details>';
   }
 
-  /** Gom các hạng mục kiến trúc vào điểm dừng: từ công trình chính của điểm dừng đến trước công trình chính của điểm dừng kế. */
   function archForStop(stops, archs, i) {
     var s = stops[i];
     if (isChuaChan()) {
@@ -816,7 +793,7 @@
       if (s && s.stop_id === 'STOP-06') targetIds.push('ARCH-08');
       return archs.filter(function (a) { return targetIds.indexOf(a.id) > -1; });
     }
-    if (isHoTriAn()) {
+    if (isHoTriAn() || isSocBomBo()) {
       return s && s.related_architecture_id ? archs.filter(function (a) { return a.id === s.related_architecture_id; }) : [];
     }
     var start = -1;
@@ -868,7 +845,7 @@
       }
       html += '<ol class="route">' + stops.map(function (s, i) { return stopCard(s, i, stops, archs); }).join('') + '</ol>';
     } else {
-      html += '<p class="muted small">' + archs.length + (isBuGiaMap() ? ' địa điểm và hạng mục. Chạm tên để mở.</p>' : isChuaChan() ? ' hạng mục cảnh quan, kiến trúc & di tích. Chạm tên để mở.</p>' : isHoTriAn() ? ' hạng mục công trình thủy điện & lòng hồ. Chạm tên để mở.</p>' : isTaThiet() ? ' hạng mục kiến trúc. Chạm tên để mở.</p>' : ' hạng mục kiến trúc theo thứ tự trên trục thần đạo. Chạm tên để mở.</p>') +
+      html += '<p class="muted small">' + archs.length + (isBuGiaMap() ? ' địa điểm và hạng mục. Chạm tên để mở.</p>' : isChuaChan() ? ' hạng mục cảnh quan, kiến trúc & di tích. Chạm tên để mở.</p>' : isHoTriAn() ? ' hạng mục công trình thủy điện & lòng hồ. Chạm tên để mở.</p>' : isTaThiet() ? ' hạng mục kiến trúc. Chạm tên để mở.</p>' : isSocBomBo() ? ' hạng mục không gian di tích &amp; văn hóa S\'tiêng. Chạm tên để mở.</p>' : isChuaOng() ? ' hạng mục kiến trúc theo bố cục tứ hợp viện. Chạm tên để mở.</p>' : ' hạng mục kiến trúc theo thứ tự trên trục thần đạo. Chạm tên để mở.</p>') +
         '<div class="arch-list">' + archs.map(function (a) { return archCard(a, {}); }).join('') + '</div>';
     }
     return html;
@@ -879,7 +856,7 @@
     if (!nStops) state.journeyView = 'arch';
     var views = [];
     if (nStops) views.push(['journey', 'Hành trình ' + nStops + ' điểm dừng']);
-    if (nArch) views.push(['arch', nArch + (isBuGiaMap() ? ' địa điểm và hạng mục' : isHoTriAn() ? ' hạng mục công trình & lòng hồ' : ' hạng mục kiến trúc')]);
+    if (nArch) views.push(['arch', nArch + (isBuGiaMap() ? ' địa điểm và hạng mục' : isHoTriAn() ? ' hạng mục công trình & lòng hồ' : isSocBomBo() ? ' hạng mục không gian & văn hóa' : ' hạng mục kiến trúc')]);
     var html = '<section class="block"><h2 class="block__title">' + esc(vj.title || 'Hành trình & Kiến trúc') + '</h2>' +
       '<div class="seg" role="group" aria-label="Chế độ xem">' + views.map(function (v) {
         return '<button type="button" class="seg__btn' + (v[0] === state.journeyView ? ' is-active' : '') + '" data-action="jview" data-view="' + v[0] + '" aria-pressed="' + (v[0] === state.journeyView) + '">' + esc(v[1]) + '</button>';
@@ -887,9 +864,6 @@
     $('#panel-journey').innerHTML = html;
   }
 
-  /* ---------------------------------------------------------------
-     9. TAB 3 – AUDIO GUIDE (Web Speech API, vi-VN)
-     --------------------------------------------------------------- */
   var Speech = (function () {
     var synth = window.speechSynthesis;
     var ok = !!(synth && window.SpeechSynthesisUtterance);
@@ -923,7 +897,7 @@
         if (e && (e.error === 'canceled' || e.error === 'interrupted')) return;
         status = 'idle'; emit(false, (e && e.error) || 'error');
       };
-      keep = u; // giữ tham chiếu, tránh bị GC làm mất sự kiện trên Chrome
+      keep = u;
       setTimeout(function () { if (my === token && status === 'playing') synth.speak(keep); }, 40);
       emit();
     }
@@ -1122,9 +1096,6 @@
     if (s.hasVoice !== undefined) updateVoiceHint();
   }
 
-  /* ---------------------------------------------------------------
-     10. TAB 4 – THƯ VIỆN ẢNH
-     --------------------------------------------------------------- */
   function imageSources(d) {
     var seen = {}, out = [];
     arr(d.gallery).forEach(function (g) {
@@ -1166,6 +1137,14 @@
         }).join('') + '</div>';
       } else if (isHoTriAn()) {
         html += '<div class="gallery-filter" role="group" aria-label="Lọc ảnh theo danh mục">' + ['Tất cả', 'Ảnh công trình kỹ thuật', 'Ảnh toàn cảnh', 'Ảnh cảnh quan hồ chứa', 'Ảnh hạ tầng kết nối'].map(function (category, i) {
+          return '<button type="button" class="chip' + (i ? '' : ' is-active') + '" data-action="gallery-filter" data-category="' + esc(category) + '" aria-pressed="' + (i ? 'false' : 'true') + '">' + esc(category) + '</button>';
+        }).join('') + '</div>';
+      } else if (isSocBomBo()) {
+        html += '<div class="gallery-filter" role="group" aria-label="Lọc ảnh theo danh mục">' + ['Tất cả', 'Ảnh toàn cảnh', 'Ảnh từng công trình', 'Ảnh hiện vật', 'Ảnh hoạt động văn hóa'].map(function (category, i) {
+          return '<button type="button" class="chip' + (i ? '' : ' is-active') + '" data-action="gallery-filter" data-category="' + esc(category) + '" aria-pressed="' + (i ? 'false' : 'true') + '">' + esc(category) + '</button>';
+        }).join('') + '</div>';
+      } else if (isChuaOng()) {
+        html += '<div class="gallery-filter" role="group" aria-label="Lọc ảnh theo danh mục">' + ['Tất cả', 'Ảnh toàn cảnh', 'Ảnh từng công trình', 'Ảnh chi tiết kiến trúc', 'Ảnh nội thất và hiện vật', 'Ảnh hoạt động văn hóa'].map(function (category, i) {
           return '<button type="button" class="chip' + (i ? '' : ' is-active') + '" data-action="gallery-filter" data-category="' + esc(category) + '" aria-pressed="' + (i ? 'false' : 'true') + '">' + esc(category) + '</button>';
         }).join('') + '</div>';
       }
@@ -1213,9 +1192,6 @@
     if (n) openLightbox((state.lbIndex + delta + n) % n);
   }
 
-  /* ---------------------------------------------------------------
-     11. TAB 5 – QUIZ
-     --------------------------------------------------------------- */
   var LV_WORDS = { remember: 'Nhớ', understand: 'Hiểu', apply: 'Vận dụng', analyze: 'Phân tích', analyse: 'Phân tích', evaluate: 'Đánh giá', create: 'Sáng tạo', field_observation: 'Quan sát thực địa' };
   function levelInfo(key) {
     var m = /^level_(\d+)_(.+)$/.exec(key || '');
@@ -1390,9 +1366,6 @@
     showDialog(dlg);
   }
 
-  /* ---------------------------------------------------------------
-     12. TAB 6 – THÔNG TIN, NỘI QUY & MINH BẠCH NGUỒN
-     --------------------------------------------------------------- */
   var INFO_LABELS = {
     opening_hours: 'Giờ mở cửa', operating_days: 'Ngày hoạt động', admission_fee: 'Giá vé',
     parking: 'Bãi giữ xe', restrooms: 'Nhà vệ sinh', wheelchair_accessibility: 'Lối đi cho xe lăn', elderly_support: 'Hỗ trợ người cao tuổi',
@@ -1501,9 +1474,6 @@
     updateFvcCount();
   }
 
-  /* ---------------------------------------------------------------
-     13. FOOTER
-     --------------------------------------------------------------- */
   function renderFooter(d) {
     var md = d.metadata || {}, ov = d.overview || {};
     var imgSrcs = imageSources(d);
@@ -1520,9 +1490,6 @@
     $('#footer').hidden = false;
   }
 
-  /* ---------------------------------------------------------------
-     14. TAB, DIALOG, ĐIỀU HƯỚNG
-     --------------------------------------------------------------- */
   function buildTabs(d) {
     var defs = [
       { id: 'overview', label: 'Tổng quan', icon: 'overview', render: renderOverview, ok: true },
@@ -1564,7 +1531,7 @@
       p.hidden = !on;
     });
     if (opts.hash !== false) {
-      try { history.replaceState(null, '', location.pathname + location.search + '#' + id); } catch (e) { /* file:// một số trình duyệt chặn */ }
+      try { history.replaceState(null, '', location.pathname + location.search + '#' + id); } catch (e) {  }
     }
     if (opts.scroll !== false) {
       var top = $('#main').getBoundingClientRect().top + window.pageYOffset - (window.matchMedia('(min-width: 768px)').matches ? $('#tabs').offsetHeight : 0) - 8;
@@ -1602,12 +1569,9 @@
     }
   }
 
-  /* ---------------------------------------------------------------
-     15. SỰ KIỆN (ủy quyền)
-     --------------------------------------------------------------- */
   function onClick(e) {
     var dlg = e.target;
-    if (dlg && dlg.tagName === 'DIALOG') { dlg.close(); return; }          // bấm nền mờ để đóng
+    if (dlg && dlg.tagName === 'DIALOG') { dlg.close(); return; }
     var el = e.target.closest ? e.target.closest('[data-action]') : null;
     if (!el) return;
     var a = el.getAttribute('data-action');
@@ -1737,7 +1701,6 @@
 
   function onKey(e) {
     var t = e.target;
-    // mũi tên trái/phải trong thanh tab & thanh mốc hành chính
     if ((e.key === 'ArrowRight' || e.key === 'ArrowLeft') && t.closest) {
       var group = t.closest('[role="tablist"]');
       if (group) {
@@ -1757,7 +1720,6 @@
     }
   }
 
-  /** Ảnh lỗi: thử ảnh gốc, nếu vẫn lỗi thì thay bằng khung chữ gọn (không để ảnh vỡ). */
   function onImgError(e) {
     var img = e.target;
     if (!img || img.tagName !== 'IMG' || !img.classList.contains('js-img')) return;
@@ -1776,9 +1738,6 @@
     if (img.parentNode) img.parentNode.replaceChild(box, img);
   }
 
-  /* ---------------------------------------------------------------
-     16. KHỞI ĐỘNG
-     --------------------------------------------------------------- */
   function init(d) {
     if (d.schema_version && String(d.schema_version).split('.')[0] !== '2') {
       console.warn('[Di sản số] Dữ liệu có schema_version ' + d.schema_version + ' – khung mẫu được viết cho 2.x.');
@@ -1792,6 +1751,8 @@
     if (isChuaChan()) document.documentElement.setAttribute('data-theme', 'sacred-peak');
     if (isHoTriAn()) document.documentElement.setAttribute('data-theme', 'hydro-reservoir');
     if (isTanHiep()) document.documentElement.setAttribute('data-theme', 'tan-hiep-memorial');
+    if (isSocBomBo()) document.documentElement.setAttribute('data-theme', 'stieng-bom-bo');
+    if (isChuaOng()) document.documentElement.setAttribute('data-theme', 'temple-heritage');
     updateFavicon(getBadgeSpec());
     $('#stateLoading').hidden = true;
     renderHero(d);

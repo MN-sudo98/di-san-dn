@@ -1,4 +1,3 @@
-/* Tự sinh từ data/di-tich/nui-ba-ra.json. */
 window.FALLBACK_HERITAGE_DATA_BY_ID = window.FALLBACK_HERITAGE_DATA_BY_ID || {};
 window.FALLBACK_HERITAGE_DATA_BY_ID["nui-ba-ra"] = {
   "schema_version": "2.0",

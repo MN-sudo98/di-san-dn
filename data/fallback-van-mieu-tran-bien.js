@@ -1,4 +1,4 @@
-/* Dữ liệu nhúng sẵn – TỰ SINH từ data/di-tich/tran-bien-heritage-v2.json bằng tools/build-fallback.ps1. Đừng sửa tay. */
+/* Dữ liệu nhúng sẵn – TỰ SINH từ data/di-tich/tran-bien-heritage-v2.json bằng tools/build-fallback.mjs. Đừng sửa tay. */
 window.FALLBACK_HERITAGE_DATA = {
   "schema_version": "2.0",
   "id": "van-mieu-tran-bien",
@@ -1352,73 +1352,79 @@ window.FALLBACK_HERITAGE_DATA = {
     },
     {
       "id": "IMG-02",
-      "category": "Ảnh toàn cảnh",
-      "title": "Cảnh quan kiến trúc Văn Miếu Trấn Biên (ảnh chụp ngày 27/09/2019, ảnh 3)",
-      "description": "Góc chụp cảnh quan kiến trúc và khuôn viên Văn Miếu Trấn Biên ngày 27/09/2019.",
+      "category": "Ảnh từng công trình",
+      "title": "Cổng Tam quan Văn Miếu Môn",
+      "description": "Cổng chính Văn Miếu Môn tại mặt tiền Văn Miếu Trấn Biên (phường Trấn Biên, thành phố Đồng Nai) với kiến trúc tam quan lợp ngói thanh lưu ly xanh ngọc, bảng đề chữ Hán 'VĂN MIẾU MÔN', phía sau nhìn xuyên qua vòm cổng là Nhà bia truyền thống.",
       "related_architecture_ids": [
-        "ARCH-07"
+        "ARCH-01",
+        "ARCH-02"
       ],
-      "image_content": "Không gian kiến trúc mái truyền thống và cây xanh trong khuôn viên Văn Miếu Trấn Biên.",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/V%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai%2C_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_%283%29.jpg",
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:V%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai,_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_(3).jpg",
-      "author": "Phương Huy",
-      "license": "CC BY-SA 4.0",
-      "resolution": "2048x1152",
-      "accessed_date": "2026-12-01",
-      "usage_notes": "Ghi công tác giả Phương Huy và giấy phép CC BY-SA 4.0 khi hiển thị trên website.",
+      "image_content": "Mặt tiền Văn Miếu Môn kiến trúc tam quan, mái ngói thanh lưu ly xanh ngọc và lối vào Nhà bia truyền thống.",
+      "url": "https://i1-dulich.vnecdn.net/2020/11/27/IMG-0264-1606446978.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ztH-neZYJoxyexQETLQvBQ",
+      "source_name": "VnExpress",
+      "source_url": "https://vnexpress.net/van-mieu-hon-300-nam-o-nam-bo-4197951.html",
+      "author": "Huỳnh Nhi",
+      "license": "Tư liệu báo chí VnExpress (vnexpress.net) / ghi nguồn khi sử dụng",
+      "resolution": "1200x800",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ VnExpress (người chụp: Huỳnh Nhi), ghi rõ nguồn và tác giả khi sử dụng cho mục đích giáo dục.",
       "verification_status": "verified",
       "source_ids": [
-        "SRC-20"
+        "SRC-22"
       ]
     },
     {
       "id": "IMG-03",
-      "category": "Ảnh toàn cảnh",
-      "title": "Cảnh quan kiến trúc Văn Miếu Trấn Biên (ảnh chụp ngày 27/09/2019, ảnh 4)",
-      "description": "Góc chụp thứ hai trong bộ ảnh tư liệu kiến trúc Văn Miếu Trấn Biên ngày 27/09/2019.",
-      "related_architecture_ids": [],
-      "image_content": "Cảnh quan khuôn viên và kiến trúc Văn Miếu Trấn Biên tại Đồng Nai.",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/V%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai%2C_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_%284%29.jpg",
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:V%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai,_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_(4).jpg",
-      "author": "Phương Huy",
-      "license": "CC BY-SA 4.0",
-      "resolution": "2048x1152",
-      "accessed_date": "2026-12-01",
-      "usage_notes": "Giữ nguyên URL đã đối chiếu từ bộ dữ liệu nền và ghi công tác giả Phương Huy (CC BY-SA 4.0); cần xác minh thêm hạng mục cụ thể xuất hiện trong khung hình khi gắn chú thích chi tiết.",
-      "verification_status": "corroborated",
+      "category": "Ảnh từng công trình",
+      "title": "Khuê Văn Các Văn Miếu Trấn Biên",
+      "description": "Công trình Khuê Văn Các tại Văn Miếu Trấn Biên với kiến trúc 2 tầng, 3 tầng mái lợp ngói thanh lưu ly và ô cửa sổ tròn tượng trưng cho sao Khuê ở tầng trên; qua cổng vòm tầng dưới nhìn thẳng tới Đại Thành Môn và Nhà thờ chính.",
+      "related_architecture_ids": [
+        "ARCH-03",
+        "ARCH-05"
+      ],
+      "image_content": "Chính diện Khuê Văn Các với 2 tầng, mái ngói thanh lưu ly và ô cửa sổ tròn sao Khuê.",
+      "url": "https://media.vov.vn/sites/default/files/styles/large/public/2021-07/vanmieu_tranbien_03.jpg",
+      "source_name": "VOV.VN (Đài Tiếng nói Việt Nam)",
+      "source_url": "https://vov.vn/du-lich/anh-cua-ban/tham-van-mieu-tran-bien-hon-300-nam-tuoi-871081.vov",
+      "author": "CTV Hà Thành",
+      "license": "Tư liệu báo chí VOV.VN (vov.vn) / ghi nguồn khi sử dụng",
+      "resolution": "900x600",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ VOV.VN (người chụp: CTV Hà Thành), ghi rõ nguồn và tác giả khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
       "source_ids": [
-        "SRC-20"
+        "SRC-23"
       ]
     },
     {
       "id": "IMG-04",
-      "category": "Ảnh toàn cảnh",
-      "title": "Cảnh quan kiến trúc Văn Miếu Trấn Biên (ảnh chụp ngày 27/09/2019, ảnh 5)",
-      "description": "Góc chụp thứ ba trong bộ ảnh tư liệu kiến trúc Văn Miếu Trấn Biên ngày 27/09/2019.",
-      "related_architecture_ids": [],
-      "image_content": "Cảnh quan khuôn viên và kiến trúc Văn Miếu Trấn Biên tại Đồng Nai.",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/V%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai%2C_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_%285%29.jpg",
-      "source_name": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:V%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai,_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_(5).jpg",
-      "author": "Phương Huy",
-      "license": "CC BY-SA 4.0",
-      "resolution": "2048x1152",
-      "accessed_date": "2026-12-01",
-      "usage_notes": "Giữ nguyên URL đã đối chiếu từ bộ dữ liệu nền và ghi công tác giả Phương Huy (CC BY-SA 4.0); cần xác minh thêm hạng mục cụ thể xuất hiện trong khung hình.",
-      "verification_status": "corroborated",
+      "category": "Ảnh từng công trình",
+      "title": "Nhà bia truyền thống Trấn Biên – Đồng Nai",
+      "description": "Nhà bia truyền thống nằm phía sau Văn Miếu Môn và trước Khuê Văn Các, kiến trúc nhà vuông mái ngói thanh lưu ly che tấm bia đá xanh khắc văn bia giới thiệu lịch sử Văn Miếu Trấn Biên và truyền thống tôn vinh hiền tài.",
+      "related_architecture_ids": [
+        "ARCH-02"
+      ],
+      "image_content": "Kiến trúc Nhà bia truyền thống mái ngói xanh ngọc che tấm bia đá lớn giữa sân trục thần đạo.",
+      "url": "https://i1-dulich.vnecdn.net/2020/11/27/IMG-0263-1606447065.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=v-3U_q36O_toTfMcKseiuQ",
+      "source_name": "VnExpress",
+      "source_url": "https://vnexpress.net/van-mieu-hon-300-nam-o-nam-bo-4197951.html",
+      "author": "Huỳnh Nhi",
+      "license": "Tư liệu báo chí VnExpress (vnexpress.net) / ghi nguồn khi sử dụng",
+      "resolution": "1200x800",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ VnExpress (người chụp: Huỳnh Nhi), ghi rõ nguồn và tác giả khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
       "source_ids": [
-        "SRC-20"
+        "SRC-22"
       ]
     },
     {
       "id": "IMG-05",
       "category": "Ảnh toàn cảnh",
       "title": "Cảnh quan kiến trúc Văn Miếu Trấn Biên (ảnh chụp ngày 27/09/2019, ảnh 6)",
-      "description": "Góc chụp thứ tư trong bộ ảnh tư liệu kiến trúc Văn Miếu Trấn Biên ngày 27/09/2019.",
+      "description": "Góc chụp cảnh quan khuôn viên và kiến trúc Văn Miếu Trấn Biên ngày 27/09/2019.",
       "related_architecture_ids": [],
-      "image_content": "Cảnh quan khuôn viên và kiến trúc Văn Miếu Trấn Biên tại Đồng Nai.",
+      "image_content": "Cảnh quan khuôn viên và kiến trúc Văn Miếu Trấn Biên tại phường Trấn Biên, thành phố Đồng Nai.",
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/V%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai%2C_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_%286%29.jpg",
       "source_name": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:V%C4%83n_Mi%E1%BA%BFu_Tr%E1%BA%A5n_Bi%C3%AAn_%C4%90%E1%BB%93ng_Nai,_ng%C3%A0y_27_th%C3%A1ng_9_n%C4%83m_2019_(6).jpg",
@@ -1433,80 +1439,116 @@ window.FALLBACK_HERITAGE_DATA = {
       ]
     },
     {
-      "id": "IMG-REQ-01",
-      "category": "Ảnh từng công trình",
-      "title": "Ảnh Văn Miếu Môn (Cổng Tam quan Văn Miếu Trấn Biên)",
-      "description": "Cần chụp hoặc sưu tầm ảnh có bản quyền rõ ràng của Văn Miếu Môn tại Văn Miếu Trấn Biên.",
+      "id": "IMG-06",
+      "category": "Ảnh toàn cảnh",
+      "title": "Hồ Tịnh Quang, Đại Thành Môn và Nhà thờ chính",
+      "description": "Góc nhìn toàn cảnh từ phía hồ Tịnh Quang soi bóng kiến trúc tam quan Đại Thành Môn và tòa Nhà thờ chính (Bái đường) mái ngói xanh uy nghi phía sau trong khuôn viên Văn Miếu Trấn Biên.",
       "related_architecture_ids": [
-        "ARCH-01"
+        "ARCH-04",
+        "ARCH-05",
+        "ARCH-07"
       ],
-      "image_content": "Mặt trước Văn Miếu Môn và hệ mái ngói lưu ly xanh ngọc.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Cần chụp thực địa hoặc xin cấp phép ảnh từ Bảo tàng Đồng Nai; tuyệt đối không lấy nhầm ảnh cổng Văn Miếu Môn tại Hà Nội.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "image_content": "Hồ Tịnh Quang soi bóng cổng Đại Thành Môn và Nhà thờ chính Văn Miếu Trấn Biên.",
+      "url": "https://i1-dulich.vnecdn.net/2020/11/27/IMG-0251.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pNQK4YWq0rRLrR-KuKAihg",
+      "source_name": "VnExpress",
+      "source_url": "https://vnexpress.net/van-mieu-hon-300-nam-o-nam-bo-4197951.html",
+      "author": "Huỳnh Nhi",
+      "license": "Tư liệu báo chí VnExpress (vnexpress.net) / ghi nguồn khi sử dụng",
+      "resolution": "1200x800",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ VnExpress (người chụp: Huỳnh Nhi), ghi rõ nguồn và tác giả khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-22"
+      ]
     },
     {
-      "id": "IMG-REQ-02",
+      "id": "IMG-07",
       "category": "Ảnh chi tiết kiến trúc",
-      "title": "Ảnh cận cảnh Khuê Văn Các và ô cửa sổ sao Khuê",
-      "description": "Cần bổ sung ảnh chụp chính diện Khuê Văn Các và chi tiết ô cửa tròn tỏa tia sáng tại Văn Miếu Trấn Biên.",
+      "title": "Nội thất gian thờ Chủ tịch Hồ Chí Minh tại Nhà thờ chính",
+      "description": "Không gian nội thất gian trung tâm Nhà thờ chính (Bái đường) Văn Miếu Trấn Biên với hoành phi sơn son thếp vàng 'VĂN HIẾN TRẤN BIÊN', bức phù điêu trống đồng Ngọc Lũ phía sau tượng Chủ tịch Hồ Chí Minh và đôi hạc chầu bằng đồng.",
       "related_architecture_ids": [
-        "ARCH-03"
+        "ARCH-07"
       ],
-      "image_content": "Cấu trúc 2 tầng, mái ngói xanh ngọc và ô cửa tròn tầng trên của Khuê Văn Các.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Có thể chụp thực địa khi triển khai gắn NFC/QR.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "image_content": "Gian thờ trung tâm Nhà thờ chính với tượng Chủ tịch Hồ Chí Minh, hoành phi 'VĂN HIẾN TRẤN BIÊN' và phù điêu trống đồng.",
+      "url": "https://i1-dulich.vnecdn.net/2020/11/27/IMG-0208-1606447012.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PuKSBl_p9KFLB3xoFsSV-g",
+      "source_name": "VnExpress",
+      "source_url": "https://vnexpress.net/van-mieu-hon-300-nam-o-nam-bo-4197951.html",
+      "author": "Huỳnh Nhi",
+      "license": "Tư liệu báo chí VnExpress (vnexpress.net) / ghi nguồn khi sử dụng",
+      "resolution": "1200x800",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ VnExpress (người chụp: Huỳnh Nhi), ghi rõ nguồn và tác giả khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-22"
+      ]
     },
     {
-      "id": "IMG-REQ-03",
+      "id": "IMG-08",
       "category": "Ảnh hiện vật",
-      "title": "Ảnh Nhà bia truyền thống và Vườn tượng 13 danh nhân đá xanh",
-      "description": "Cần ảnh tư liệu có bản quyền của tấm bia khắc bài phú GS. Vũ Khiêu, hiện vật trong Tả vu – Hữu vu và Vườn tượng danh nhân.",
+      "title": "Bia chữ 'Văn' trong nhà Thư khố (khu Tả vu – Hữu vu)",
+      "description": "Bên trong nhà Thư khố (một trong các công trình đăng đối Tả vu – Hữu vu phía trước hai bên Nhà thờ chính) trưng bày tấm bia đá xanh khắc chữ 'Văn' thếp vàng cùng câu đối, bàn ghế gỗ truyền thống và tư liệu về văn hóa Biên Hòa – Đồng Nai.",
       "related_architecture_ids": [
-        "ARCH-02",
-        "ARCH-08",
+        "ARCH-08"
+      ],
+      "image_content": "Không gian bên trong nhà Thư khố với tấm bia đá khắc chữ 'Văn' thếp vàng và câu đối truyền thống.",
+      "url": "https://media.vov.vn/sites/default/files/styles/large/public/2021-07/vanmieu_tranbien_12.jpg",
+      "source_name": "VOV.VN (Đài Tiếng nói Việt Nam)",
+      "source_url": "https://vov.vn/du-lich/anh-cua-ban/tham-van-mieu-tran-bien-hon-300-nam-tuoi-871081.vov",
+      "author": "CTV Hà Thành",
+      "license": "Tư liệu báo chí VOV.VN (vov.vn) / ghi nguồn khi sử dụng",
+      "resolution": "900x600",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ VOV.VN (người chụp: CTV Hà Thành), ghi rõ nguồn và tác giả khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-23"
+      ]
+    },
+    {
+      "id": "IMG-09",
+      "category": "Ảnh từng công trình",
+      "title": "Vườn tượng danh nhân văn hóa Trấn Biên",
+      "description": "Tượng đá xanh vua Lý Thái Tổ uy nghiêm đặt trên bệ đá cao tại Vườn tượng danh nhân văn hóa trong khuôn viên Văn Miếu Trấn Biên, nơi tôn vinh 13 vị danh nhân lịch sử và văn hóa tiêu biểu của dân tộc và vùng đất Nam Bộ.",
+      "related_architecture_ids": [
         "ARCH-09"
       ],
-      "image_content": "Bia đá truyền thống, tủ trưng bày Thư khố/Văn vật khố và tượng đá xanh Vua Lý Thái Tổ cùng 12 danh nhân.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Cần xin phép chụp ảnh trong khu nội tự nếu chụp không gian thờ tự/trưng bày.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "image_content": "Tượng đá xanh vua Lý Thái Tổ và không gian cây xanh tại Vườn tượng danh nhân văn hóa Trấn Biên.",
+      "url": "https://cdn.bvhttdl.gov.vn/uploads/oldscontents/20250225091445646/1120250224202448-1740449567143-1740449568093279993460.jpg",
+      "source_name": "Cổng Thông tin điện tử Bộ Văn hóa, Thể thao và Du lịch",
+      "source_url": "https://bvhttdl.gov.vn/dong-nai-phat-huy-gia-tri-cac-cong-trinh-tai-van-mieu-tran-bien-20250225091445646.htm",
+      "author": "L.Na",
+      "license": "Cổng TTĐT Bộ Văn hóa, Thể thao và Du lịch (bvhttdl.gov.vn) / ghi nguồn khi sử dụng",
+      "resolution": "784x542",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ Cổng TTĐT Bộ Văn hóa, Thể thao và Du lịch (người chụp: L.Na), ghi rõ nguồn khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-24"
+      ]
     },
     {
-      "id": "IMG-REQ-04",
-      "category": "Ảnh tư liệu lịch sử",
-      "title": "Tư liệu bản vẽ hoặc ảnh lịch sử liên quan giai đoạn trước 1861 / phục dựng 1998–2002",
-      "description": "Cần sưu tầm tư liệu lưu trữ chính thức từ Bảo tàng Đồng Nai hoặc Thư viện tỉnh.",
-      "related_architecture_ids": [],
-      "image_content": "Tư liệu lưu trữ quá trình phục dựng năm 1998–2002 (di tích gốc bị phá hủy năm 1861 nên không dùng ảnh minh họa thay thế).",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Không dùng ảnh công trình hiện đại hay ảnh minh họa chung làm ảnh tư liệu lịch sử cổ.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "id": "IMG-10",
+      "category": "Ảnh hoạt động văn hóa",
+      "title": "Lễ Tết Thầy cho học sinh tại sân hành lễ Văn Miếu Trấn Biên",
+      "description": "Đông đảo học sinh mặc đồng phục, đeo khăn quàng đỏ tham dự hoạt động giáo dục truyền thống 'Lễ Tết Thầy' tổ chức trang trọng trước sân Nhà thờ chính Văn Miếu Trấn Biên vào dịp đầu xuân.",
+      "related_architecture_ids": [
+        "ARCH-07"
+      ],
+      "image_content": "Học sinh tham dự nghi thức 'Lễ Tết Thầy' trước sân Nhà thờ chính Văn Miếu Trấn Biên.",
+      "url": "https://i1-vnexpress.vnecdn.net/2020/01/27/tet-thay-2-2863-1580095108.jpg?w=1020&h=0&q=100&dpr=1&fit=crop&s=16Z6t9ZLURPdQEGwRtu5oQ",
+      "source_name": "VnExpress",
+      "source_url": "https://vnexpress.net/nghin-nguoi-du-le-tet-thay-4047087.html",
+      "author": "Trung Tuyến",
+      "license": "Tư liệu báo chí VnExpress (vnexpress.net) / ghi nguồn khi sử dụng",
+      "resolution": "750x502",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh từ VnExpress (người chụp: Trung Tuyến), ghi rõ nguồn và tác giả khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-25"
+      ]
     }
   ],
   "quiz": {
@@ -2300,6 +2342,70 @@ window.FALLBACK_HERITAGE_DATA = {
       ],
       "reliability_level": "low_secondary_requires_field_check",
       "notes": "Chỉ đưa vào ở mức tham khảo có gắn nhãn cần xác minh thực địa (field_verification_required)."
+    },
+    {
+      "source_id": "SRC-22",
+      "title": "Văn miếu hơn 300 năm ở Nam Bộ",
+      "author_or_agency": "VnExpress — Huỳnh Nhi",
+      "source_type": "Báo chí chính thống",
+      "url": "https://vnexpress.net/van-mieu-hon-300-nam-o-nam-bo-4197951.html",
+      "url_note": "Phóng sự ảnh kiến trúc Văn Miếu Trấn Biên trên VnExpress.",
+      "published_date": "2020-11-27",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh Cổng Tam quan Văn Miếu Môn (IMG-02)",
+        "Ảnh Nhà bia truyền thống Trấn Biên – Đồng Nai (IMG-04)",
+        "Ảnh Hồ Tịnh Quang, Đại Thành Môn và Nhà thờ chính (IMG-06)",
+        "Ảnh nội thất gian thờ Chủ tịch Hồ Chí Minh tại Nhà thờ chính (IMG-07)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ VnExpress (người chụp: Huỳnh Nhi)."
+    },
+    {
+      "source_id": "SRC-23",
+      "title": "Thăm Văn Miếu Trấn Biên hơn 300 năm tuổi",
+      "author_or_agency": "VOV.VN (Đài Tiếng nói Việt Nam) — CTV Hà Thành",
+      "source_type": "Báo chí chính thống",
+      "url": "https://vov.vn/du-lich/anh-cua-ban/tham-van-mieu-tran-bien-hon-300-nam-tuoi-871081.vov",
+      "url_note": "Bộ ảnh kiến trúc và không gian trưng bày tại Văn Miếu Trấn Biên trên VOV.VN.",
+      "published_date": "2021-07",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh Khuê Văn Các Văn Miếu Trấn Biên (IMG-03)",
+        "Ảnh bia chữ 'Văn' trong nhà Thư khố (IMG-08)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ VOV.VN (người chụp: CTV Hà Thành)."
+    },
+    {
+      "source_id": "SRC-24",
+      "title": "Đồng Nai phát huy giá trị các công trình tại Văn miếu Trấn Biên",
+      "author_or_agency": "Cổng Thông tin điện tử Bộ Văn hóa, Thể thao và Du lịch — L.Na",
+      "source_type": "Cổng thông tin cơ quan nhà nước",
+      "url": "https://bvhttdl.gov.vn/dong-nai-phat-huy-gia-tri-cac-cong-trinh-tai-van-mieu-tran-bien-20250225091445646.htm",
+      "url_note": "Bài viết và ảnh Vườn tượng danh nhân văn hóa Trấn Biên trên cổng thông tin Bộ VHTTDL.",
+      "published_date": "2025-02-25",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh Vườn tượng danh nhân văn hóa Trấn Biên (IMG-09)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Cổng TTĐT Bộ VHTTDL (người chụp: L.Na)."
+    },
+    {
+      "source_id": "SRC-25",
+      "title": "Nghìn người dự lễ Tết Thầy",
+      "author_or_agency": "VnExpress — Trung Tuyến",
+      "source_type": "Báo chí chính thống",
+      "url": "https://vnexpress.net/nghin-nguoi-du-le-tet-thay-4047087.html",
+      "url_note": "Tin và ảnh hoạt động Lễ Tết Thầy cho học sinh tại Văn Miếu Trấn Biên.",
+      "published_date": "2020-01-27",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh Lễ Tết Thầy cho học sinh tại sân hành lễ Văn Miếu Trấn Biên (IMG-10)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ VnExpress (người chụp: Trung Tuyến)."
     }
   ],
   "research_notes": {
@@ -2397,8 +2503,8 @@ window.FALLBACK_HERITAGE_DATA = {
     {
       "id": "FVC-06",
       "priority": "medium",
-      "target": "Chụp ảnh bản quyền riêng cho từng công trình còn thiếu",
-      "action": "Chụp ảnh Văn Miếu Môn, Nhà bia truyền thống, Khuê Văn Các, Đại Thành Môn, Tả vu – Hữu vu và Vườn tượng danh nhân tại thực địa để thay thế các mục image_required."
+      "target": "Bổ sung ảnh tư liệu lịch sử hoặc ảnh tự chụp thực địa góc chi tiết còn lại",
+      "action": "Đã thay thế 3 ảnh trùng lặp và bổ sung thêm ảnh các công trình chính từ VnExpress, VOV.VN và Cổng TTĐT Bộ VHTTDL (IMG-01 đến IMG-10). Khi khảo sát thực địa, có thể liên hệ Bảo tàng Đồng Nai xin thêm ảnh tư liệu phục dựng 1998–2002 hoặc chụp bổ sung khu Khổng Tử và Văn vật khố."
     }
   ]
 };

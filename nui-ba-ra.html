@@ -8,7 +8,6 @@
   <title>Di sản số và văn hóa số | Đồng Nai</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2315382a'/%3E%3Ccircle cx='32' cy='32' r='27' fill='none' stroke='%23c58f36' stroke-width='2.5'/%3E%3Ccircle cx='43' cy='20' r='5' fill='%23f4dfad'/%3E%3Cpath d='M31 12v10M29 16h4' stroke='%23f4dfad' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M10 47l14-18 8-8 10 12 12 14z' fill='%23e9d29f'/%3E%3Cpath d='M24 47l6-5-3-4 6-5' fill='none' stroke='%2315382a' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 
-  <!-- Font tải khi có mạng; offline sẽ tự dùng font hệ thống (xem font-family trong style.css) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" media="print" onload="this.media='all'"
@@ -22,7 +21,6 @@
 
   <div class="app" id="app">
 
-    <!-- ===== HERO (JS điền dữ liệu) ===== -->
     <header class="hero" id="hero">
       <div class="hero__inner">
         <p class="hero__eyebrow">Di sản số và văn hóa số</p>
@@ -30,13 +28,10 @@
       </div>
     </header>
 
-    <!-- ===== ĐỊNH DANH HÀNH CHÍNH 3 MỐC ===== -->
     <section class="admin-wrap" id="admin" aria-label="Định danh hành chính" hidden></section>
 
-    <!-- ===== TAB / BOTTOM NAV ===== -->
     <nav class="tabs" id="tabs" role="tablist" aria-label="Các phân khu nội dung" hidden></nav>
 
-    <!-- ===== NỘI DUNG ===== -->
     <main class="main" id="main" tabindex="-1">
       <div class="state state--loading" id="stateLoading" role="status">
         <span class="spinner" aria-hidden="true"></span>
@@ -49,7 +44,6 @@
     <footer class="footer" id="footer" hidden></footer>
   </div>
 
-  <!-- Modal dùng chung (căn cứ pháp lý, giá trị di sản…) -->
   <dialog class="dlg" id="modal" aria-labelledby="modalTitle">
     <div class="dlg__box">
       <button type="button" class="dlg__close" data-action="close-dialog" aria-label="Đóng">✕</button>
@@ -59,7 +53,6 @@
     </div>
   </dialog>
 
-  <!-- Lightbox ảnh -->
   <dialog class="dlg dlg--light" id="lightbox" aria-label="Xem ảnh phóng to">
     <div class="dlg__box">
       <button type="button" class="dlg__close" data-action="close-dialog" aria-label="Đóng">✕</button>
@@ -73,7 +66,6 @@
     </div>
   </dialog>
 
-  <!-- Huy hiệu hoàn thành -->
   <dialog class="dlg dlg--badge" id="badgeDlg" aria-labelledby="badgeTitle">
     <div class="dlg__box">
       <button type="button" class="dlg__close" data-action="close-dialog" aria-label="Đóng">✕</button>
@@ -84,7 +76,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <!-- Dữ liệu nhúng sẵn: chỉ dùng khi fetch() không chạy được (mở trực tiếp file:///) -->
   <script src="data/fallback-van-mieu-tran-bien.js"></script>
   <script src="data/fallback-mo-tap-the-3000-nguoi.js"></script>
   <script src="data/fallback-nui-ba-ra.js"></script>
