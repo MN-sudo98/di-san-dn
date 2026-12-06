@@ -247,6 +247,8 @@
   function isTaThiet() { return state.id === 'can-cu-ta-thiet'; }
   function isBuGiaMap() { return state.id === 'vuon-quoc-gia-bu-gia-map'; }
   function isChuaChan() { return state.id === 'nui-chua-chan'; }
+  function isHoTriAn() { return state.id === 'ho-tri-an'; }
+  function isTanHiep() { return state.id === 'nha-lao-tan-hiep'; }
   function badgeName() { return isMountain() ? 'Người chinh phục Di sản Núi Bà Rá' : CONFIG.BADGE_NAME; }
 
   function renderHero(d) {
@@ -256,7 +258,9 @@
     var hero = imgs.filter(function (g) { return g.id === 'IMG-01'; })[0] || imgs[0];
 
     var badgeText = '';
-    if (hc.type || hc.level) {
+    if (isHoTriAn()) {
+      badgeText = 'Công trình trọng điểm quốc gia · Thủy điện lớn nhất miền Nam (400 MW)';
+    } else if (hc.type || hc.level) {
       badgeText = (hc.type || '') + ' ' + String(hc.level || '').replace(/^Di tích\s*/i, '');
       if (hc.ranking_year) badgeText += ' (' + hc.ranking_year + ')';
     }
@@ -275,7 +279,8 @@
       '<h1 class="hero__title" id="heroTitle">' + esc(name) + '</h1>' +
       (isMountain() ? '<p class="hero__addr">Bơnom Brah – Ngọn núi Thần</p>' : '') +
       (isChuaChan() ? '<p class="hero__addr hero__sub">Núi Gia Lào · Đệ nhị thiên sơn (~837 m)</p>' : '') +
-      (has(cl.full_address) ? '<p class="hero__addr">' + esc(cl.full_address) + '</p>' : '') +
+      (isHoTriAn() ? '<p class="hero__addr hero__sub">Sông Đồng Nai · 400 MW (+200 MW mở rộng) · Hồ ~323 km²</p>' : '') +
+      (isHoTriAn() ? '<p class="hero__addr">Phường Trị An &amp; 8 xã ven hồ, thành phố Đồng Nai</p>' : (has(cl.full_address) ? '<p class="hero__addr">' + esc(cl.full_address) + '</p>' : '')) +
       (isMountain() ? '<p class="hero__seal"><span class="seal">Di tích cấp Quốc gia (1995) • Cao thứ 3 Nam Bộ (723–736 m)</span></p>' : '') +
       (badgeText && !isMountain() ? '<p class="hero__seal"><span class="seal"><span aria-hidden="true">★</span> ' + esc(badgeText) + '</span></p>' : '') +
       '<div class="hero__actions">' +
@@ -323,10 +328,10 @@
     host.innerHTML =
       '<div class="admin">' +
       '<div class="admin__head"><h2 class="admin__title">Định danh hành chính</h2>' +
-      '<p class="admin__hint">Địa chỉ di tích đổi tên theo ' + chain.length + ' mốc – chạm từng mốc để so sánh</p></div>' +
+      '<p class="admin__hint">' + (isHoTriAn() ? 'Địa bàn công trình &amp; lòng hồ đổi tên theo ' : 'Địa chỉ di tích đổi tên theo ') + chain.length + ' mốc – chạm từng mốc để so sánh</p></div>' +
       '<div class="steps" role="tablist" aria-label="Các mốc hành chính">' + steps + '</div>' +
       '<div class="admin__detail" id="adminDetail" role="tabpanel" aria-live="polite"></div>' +
-      (wards.length ? '<div class="admin__wards"><p><strong>' + esc(cl.ward || 'Phường mới') + '</strong> hợp nhất từ ' + wards.length + ' đơn vị cũ:</p>' +
+      (wards.length ? '<div class="admin__wards"><p><strong>' + esc(isHoTriAn() ? 'Phường Trị An' : (cl.ward || 'Phường mới')) + '</strong>' + (isHoTriAn() ? ' (cụm công trình đầu mối)' : '') + ' hợp nhất từ ' + wards.length + ' đơn vị cũ:</p>' +
         '<ul class="chips">' + wards.map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ul></div>' : '') +
       '<button type="button" class="btn btn--outline btn--block" data-action="legal">' + icon('scale') + ' Xem căn cứ pháp lý</button>' +
       '</div>';
@@ -395,12 +400,12 @@
     var rows = [], hc = ov.heritage_classification || {}, ma = ov.managing_agency || {}, as = ov.area_and_scale || {}, hl = ov.historical_location || {};
     var others = arr(ov.common_names).concat(arr(ov.historical_names)).filter(function (n) { return n !== ov.official_name; });
     if (others.length) rows.push(['Tên gọi khác', esc(others.join(' · '))]);
-    if (hc.legal_decision) rows.push(['Xếp hạng', esc((hc.type || '') + ' ' + (hc.level || '') + (hc.ranking_year ? ' – ' + hc.ranking_year : '')) + '<br><span class="muted">' + esc(hc.legal_decision) + '</span>' + metaRow(hc.verification_status, hc.source_ids)]);
+    if (hc.legal_decision) rows.push([isHoTriAn() ? 'Phân loại pháp lý' : 'Xếp hạng', esc((hc.type || '') + (hc.level ? ' · ' + hc.level : '') + (hc.ranking_year ? ' – ' + hc.ranking_year : '')) + '<br><span class="muted">' + esc(hc.legal_decision) + '</span>' + metaRow(hc.verification_status, hc.source_ids)]);
     if (hl.at_founding_1715 && hl.at_founding_1715.text) rows.push(['Vị trí khi khởi dựng', esc(hl.at_founding_1715.text) + (hl.at_founding_1715.note ? '<br><span class="muted">' + esc(hl.at_founding_1715.note) + '</span>' : '') + metaRow(hl.at_founding_1715.verification_status, hl.at_founding_1715.source_ids)]);
     if (ma.name) rows.push(['Đơn vị quản lý', esc(ma.name) + (ma.post_2026_restructuring_note ? '<br><span class="muted">' + esc(ma.post_2026_restructuring_note) + '</span>' : '') + metaRow(ma.verification_status, ma.source_ids)]);
     if (as.summary) rows.push(['Diện tích & quy mô', esc(as.summary) + metaRow(as.verification_status, as.source_ids)]);
     if (!rows.length) return '';
-    return '<details class="acc"><summary><span>Hồ sơ nhanh: tên gọi, xếp hạng, quản lý, quy mô</span></summary><div class="acc__body"><dl class="facts">' +
+    return '<details class="acc"><summary><span>' + (isHoTriAn() ? 'Hồ sơ nhanh: tên gọi, phân loại, quản lý, quy mô' : 'Hồ sơ nhanh: tên gọi, xếp hạng, quản lý, quy mô') + '</span></summary><div class="acc__body"><dl class="facts">' +
       rows.map(function (r) { return '<div><dt>' + esc(r[0]) + '</dt><dd>' + r[1] + '</dd></div>'; }).join('') + '</dl></div></details>';
   }
 
@@ -450,6 +455,14 @@
         '<div class="peak-stat"><span class="peak-stat__k">Lộ trình tiếp cận</span><strong>Cáp treo & Leo bộ</strong><small>Cáp >1,3 km · Đường Chùa · Cột điện 20–145</small></div>' +
         '</section>';
     }
+    if (isHoTriAn()) {
+      html += '<section class="hydro-summary" aria-label="Thông số chính Thủy điện và Hồ Trị An">' +
+        '<div class="hydro-stat"><span class="hydro-stat__k">Công suất phát điện</span><strong>400 MW (+200 MW)</strong><small>4 tổ máy hiện hữu · Mở rộng 2025–2027</small></div>' +
+        '<div class="hydro-stat"><span class="hydro-stat__k">Lòng hồ Trị An</span><strong>~323 km² · 2,76 tỷ m³</strong><small>Mực nước 50–62 m · &gt;70 đảo lớn nhỏ</small></div>' +
+        '<div class="hydro-stat"><span class="hydro-stat__k">Đập chính &amp; Đập tràn</span><strong>420 m · 8 khoang</strong><small>Đập tràn 150 m · Xả lũ tới 18.450 m³/s</small></div>' +
+        '<div class="hydro-stat"><span class="hydro-stat__k">Sinh thái &amp; Hạ du</span><strong>Đảo Ó – Đồng Trường</strong><small>Cắt lũ, đẩy mặn, cấp nước cho Nam Bộ</small></div>' +
+        '</section>';
+    }
     if (levels.length) {
       html += '<section class="block"><h2 class="block__title">Đọc theo mức bạn muốn</h2>' +
         '<div class="seg" role="group" aria-label="Mức đọc">' + levels.map(function (l) {
@@ -496,7 +509,7 @@
   function archCard(a, opts) {
     opts = opts || {};
     var vals = a.values || {};
-    var VALS = [['architectural', 'Giá trị kiến trúc'], ['historical', 'Giá trị lịch sử'], ['cultural_symbolic', 'Ý nghĩa văn hóa – biểu tượng'], ['ecological', 'Giá trị sinh thái'], ['educational', 'Giá trị giáo dục']];
+    var VALS = [['architectural', 'Giá trị kiến trúc'], ['historical', 'Giá trị lịch sử'], ['cultural_symbolic', 'Ý nghĩa văn hóa – biểu tượng'], ['ecological', 'Giá trị sinh thái'], ['educational', 'Giá trị giáo dục'], ['cultural', 'Giá trị văn hóa']];
     var imgs = arr(state.data.gallery).filter(function (g) { return isHttp(g.url) && arr(g.related_architecture_ids).indexOf(a.id) > -1; });
     var deep = '';
     [['Mô tả mở rộng', a.extended_description], ['Hình thức kiến trúc', a.architectural_form], ['Kết cấu & vật liệu', a.structure_and_materials],
@@ -535,6 +548,9 @@
       var targetIds = s && s.related_architecture_id ? [s.related_architecture_id] : [];
       if (s && s.stop_id === 'STOP-06') targetIds.push('ARCH-08');
       return archs.filter(function (a) { return targetIds.indexOf(a.id) > -1; });
+    }
+    if (isHoTriAn()) {
+      return s && s.related_architecture_id ? archs.filter(function (a) { return a.id === s.related_architecture_id; }) : [];
     }
     var start = -1;
     archs.forEach(function (a, idx) { if (a.id === s.related_architecture_id) start = idx; });
@@ -585,7 +601,7 @@
       }
       html += '<ol class="route">' + stops.map(function (s, i) { return stopCard(s, i, stops, archs); }).join('') + '</ol>';
     } else {
-      html += '<p class="muted small">' + archs.length + (isBuGiaMap() ? ' địa điểm và hạng mục. Chạm tên để mở.</p>' : isChuaChan() ? ' hạng mục cảnh quan, kiến trúc & di tích. Chạm tên để mở.</p>' : isTaThiet() ? ' hạng mục kiến trúc. Chạm tên để mở.</p>' : ' hạng mục kiến trúc theo thứ tự trên trục thần đạo. Chạm tên để mở.</p>') +
+      html += '<p class="muted small">' + archs.length + (isBuGiaMap() ? ' địa điểm và hạng mục. Chạm tên để mở.</p>' : isChuaChan() ? ' hạng mục cảnh quan, kiến trúc & di tích. Chạm tên để mở.</p>' : isHoTriAn() ? ' hạng mục công trình thủy điện & lòng hồ. Chạm tên để mở.</p>' : isTaThiet() ? ' hạng mục kiến trúc. Chạm tên để mở.</p>' : ' hạng mục kiến trúc theo thứ tự trên trục thần đạo. Chạm tên để mở.</p>') +
         '<div class="arch-list">' + archs.map(function (a) { return archCard(a, {}); }).join('') + '</div>';
     }
     return html;
@@ -596,7 +612,7 @@
     if (!nStops) state.journeyView = 'arch';
     var views = [];
     if (nStops) views.push(['journey', 'Hành trình ' + nStops + ' điểm dừng']);
-    if (nArch) views.push(['arch', nArch + (isBuGiaMap() ? ' địa điểm và hạng mục' : ' hạng mục kiến trúc')]);
+    if (nArch) views.push(['arch', nArch + (isBuGiaMap() ? ' địa điểm và hạng mục' : isHoTriAn() ? ' hạng mục công trình & lòng hồ' : ' hạng mục kiến trúc')]);
     var html = '<section class="block"><h2 class="block__title">' + esc(vj.title || 'Hành trình & Kiến trúc') + '</h2>' +
       '<div class="seg" role="group" aria-label="Chế độ xem">' + views.map(function (v) {
         return '<button type="button" class="seg__btn' + (v[0] === state.journeyView ? ' is-active' : '') + '" data-action="jview" data-view="' + v[0] + '" aria-pressed="' + (v[0] === state.journeyView) + '">' + esc(v[1]) + '</button>';
@@ -877,6 +893,14 @@
         html += '<div class="gallery-filter" role="group" aria-label="Lọc ảnh theo danh mục">' + ['Tất cả', 'Ảnh toàn cảnh', 'Ảnh tư liệu lịch sử'].map(function (category, i) {
           return '<button type="button" class="chip' + (i ? '' : ' is-active') + '" data-action="gallery-filter" data-category="' + esc(category) + '" aria-pressed="' + (i ? 'false' : 'true') + '">' + esc(category) + '</button>';
         }).join('') + '</div>';
+      } else if (isTanHiep()) {
+        html += '<div class="gallery-filter" role="group" aria-label="Lọc ảnh theo danh mục">' + ['Tất cả', 'Ảnh toàn cảnh', 'Ảnh từng công trình', 'Ảnh hiện vật', 'Ảnh tư liệu lịch sử'].map(function (category, i) {
+          return '<button type="button" class="chip' + (i ? '' : ' is-active') + '" data-action="gallery-filter" data-category="' + esc(category) + '" aria-pressed="' + (i ? 'false' : 'true') + '">' + esc(category) + '</button>';
+        }).join('') + '</div>';
+      } else if (isHoTriAn()) {
+        html += '<div class="gallery-filter" role="group" aria-label="Lọc ảnh theo danh mục">' + ['Tất cả', 'Ảnh công trình kỹ thuật', 'Ảnh toàn cảnh', 'Ảnh cảnh quan hồ chứa', 'Ảnh hạ tầng kết nối'].map(function (category, i) {
+          return '<button type="button" class="chip' + (i ? '' : ' is-active') + '" data-action="gallery-filter" data-category="' + esc(category) + '" aria-pressed="' + (i ? 'false' : 'true') + '">' + esc(category) + '</button>';
+        }).join('') + '</div>';
       }
       html += '<p class="muted small">' + srcNote + '</p><div class="gal">' +
         ok.map(function (g, i) {
@@ -889,7 +913,7 @@
     }
     html += '</section>';
     var missing = all.filter(function (g) { return !isHttp(g.url); });
-    if (!isMountain() && !isTaThiet() && missing.length) {
+    if (!isMountain() && !isTaThiet() && !isChuaChan() && !isHoTriAn() && missing.length) {
       html += '<section class="missing"><h2 class="block__title block__title--sm">' + icon('camera') + ' Ảnh cần bổ sung khi khảo sát thực địa <span class="count">' + missing.length + '</span></h2><ul>' +
         missing.map(function (g) { return '<li><span class="missing__id">' + esc(g.id) + '</span><div><strong>' + esc(g.title) + '</strong>' + (has(g.description) ? '<p>' + esc(g.description) + '</p>' : '') + (has(g.usage_notes) ? '<p class="small muted">' + esc(g.usage_notes) + '</p>' : '') + '</div></li>'; }).join('') + '</ul></section>';
     }
@@ -1488,6 +1512,8 @@
     if (isTaThiet()) document.documentElement.setAttribute('data-theme', 'forest-command');
     if (isBuGiaMap()) document.documentElement.setAttribute('data-theme', 'rainforest-biodiversity');
     if (isChuaChan()) document.documentElement.setAttribute('data-theme', 'sacred-peak');
+    if (isHoTriAn()) document.documentElement.setAttribute('data-theme', 'hydro-reservoir');
+    if (isTanHiep()) document.documentElement.setAttribute('data-theme', 'tan-hiep-memorial');
     $('#stateLoading').hidden = true;
     renderHero(d);
     if (isMountain()) {

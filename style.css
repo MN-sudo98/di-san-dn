@@ -806,3 +806,116 @@ html[data-theme="rainforest-biodiversity"] .block__title::before { background: l
 @media (min-width: 768px) {
   html[data-theme="rainforest-biodiversity"] .app { border: 1px solid var(--line-2); }
 }
+
+/* Công trình Thủy điện Trị An và Hồ Trị An – Hạ tầng thủy điện & Cảnh quan sông nước */
+html[data-theme="hydro-reservoir"] {
+  --jade-950: #072b38; --jade-900: #0a3b4d; --jade-800: #0e4d64; --jade-700: #135d78; --jade-600: #176b87; --jade-500: #2986a3;
+  --jade-200: #b9d8e4; --jade-100: #dceef5; --jade-50: #eef7fa;
+  --gold-800: #6b490e; --gold-700: #875c10; --gold-600: #b07c1b; --gold-500: #d49a2a; --gold-300: #ecc468; --gold-200: #f6dfac; --gold-100: #fdf6e4;
+  --son-700: #9e430f; --son-600: #c85a17; --son-100: #fceee5;
+  --cream: #f4f8fa; --paper: #ffffff; --ink: #102a36; --ink-2: #2e4b59; --muted: #506a77; --line: #d4e3ea; --line-2: #bacfd9;
+  --shadow-1: 0 1px 2px rgba(14, 77, 100, .08), 0 4px 14px rgba(14, 77, 100, .06);
+  --shadow-2: 0 10px 30px rgba(14, 77, 100, .18);
+  /* Hoa văn sóng nước lòng hồ xếp nhịp đều kết hợp lưới kỹ thuật mảnh & cánh tua-bin cách điệu */
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='56' viewBox='0 0 72 56'%3E%3Cpath d='M36 0v56M0 28h72' fill='none' stroke='%230E4D64' stroke-opacity='.07' stroke-width='.8'/%3E%3Cpath d='M0 16q18-5 36 0t36 0' fill='none' stroke='%23176B87' stroke-opacity='.15' stroke-width='1.15'/%3E%3Cpath d='M0 44q18-5 36 0t36 0' fill='none' stroke='%23176B87' stroke-opacity='.11' stroke-width='1'/%3E%3Ccircle cx='36' cy='28' r='4.8' fill='none' stroke='%23D49A2A' stroke-opacity='.22' stroke-width='1'/%3E%3Cpath d='M36 22v12M30 28h12' stroke='%23D49A2A' stroke-opacity='.2' stroke-width='1' stroke-linecap='round'/%3E%3Ccircle cx='18' cy='28' r='1.1' fill='%23C85A17' fill-opacity='.18'/%3E%3Ccircle cx='54' cy='28' r='1.1' fill='%23C85A17' fill-opacity='.18'/%3E%3C/svg%3E");
+}
+html[data-theme="hydro-reservoir"] body { background: #d8e7ee var(--pattern); }
+html[data-theme="hydro-reservoir"] .hero { background: #0e4d64 var(--pattern); border-bottom-color: var(--gold-500); }
+html[data-theme="hydro-reservoir"] .hero__shade {
+  background:
+    radial-gradient(circle at 16% 20%, rgba(212, 154, 42, .2), transparent 40%),
+    linear-gradient(180deg, rgba(14, 77, 100, .58) 0%, rgba(23, 107, 135, .14) 30%, rgba(14, 77, 100, .64) 64%, rgba(7, 43, 56, .96) 100%);
+}
+html[data-theme="hydro-reservoir"] .hero__sub { color: var(--gold-200); font-weight: 500; }
+html[data-theme="hydro-reservoir"] .seal {
+  color: #072b38;
+  background: linear-gradient(135deg, #f6dfac, #ecc468 50%, #d49a2a);
+  box-shadow: 0 2px 12px rgba(7, 43, 56, .35), inset 0 0 0 1px rgba(255, 250, 236, .45);
+}
+html[data-theme="hydro-reservoir"] .admin {
+  border-color: rgba(23, 107, 135, .24);
+  border-top: 4px solid var(--jade-600);
+  background-image: linear-gradient(90deg, #176b87 0%, #2986a3 55%, #d49a2a 84%, #c85a17 100%);
+  background-size: 100% 3px;
+  background-repeat: no-repeat;
+  background-position: top left;
+}
+html[data-theme="hydro-reservoir"] .block__title::before {
+  background: linear-gradient(180deg, #176b87, #d49a2a 72%, #c85a17);
+}
+html[data-theme="hydro-reservoir"] .tabs { background: rgba(244, 248, 250, .96); }
+html[data-theme="hydro-reservoir"] .footer { background: #0a3b4d; background-image: var(--pattern); border-top-color: var(--gold-500); }
+html[data-theme="hydro-reservoir"] .hydro-summary {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px;
+}
+html[data-theme="hydro-reservoir"] .hydro-stat {
+  background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--jade-600);
+  border-radius: var(--radius-sm); padding: 11px 12px; box-shadow: var(--shadow-1);
+  display: flex; flex-direction: column; gap: 2px;
+}
+html[data-theme="hydro-reservoir"] .hydro-stat:nth-child(2n) { border-top-color: var(--gold-500); }
+html[data-theme="hydro-reservoir"] .hydro-stat:nth-child(3) { border-top-color: var(--son-600); }
+html[data-theme="hydro-reservoir"] .hydro-stat__k {
+  font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; color: var(--jade-700);
+}
+html[data-theme="hydro-reservoir"] .hydro-stat strong {
+  font-family: var(--font-serif); font-size: 1.04rem; line-height: 1.25; color: var(--jade-900);
+}
+html[data-theme="hydro-reservoir"] .hydro-stat small { font-size: .76rem; line-height: 1.4; color: var(--muted); }
+html[data-theme="hydro-reservoir"] .gallery-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+html[data-theme="hydro-reservoir"] .gal__item[hidden] { display: none; }
+@media (min-width: 700px) {
+  html[data-theme="hydro-reservoir"] .hydro-summary { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+}
+@media (min-width: 768px) {
+  html[data-theme="hydro-reservoir"] .app {
+    border: 1px solid rgba(23, 107, 135, .28);
+    box-shadow: 0 14px 36px rgba(14, 77, 100, .18), 0 0 0 3px rgba(212, 154, 42, .14);
+  }
+}
+
+/* Di tích lịch sử Nhà lao Tân Hiệp – Kiên cường, hào hùng & dấu ấn tư liệu */
+html[data-theme="tan-hiep-memorial"] {
+  --jade-950: #261918; --jade-900: #3a2321; --jade-800: #4c2d29; --jade-700: #633934; --jade-600: #7a463f; --jade-500: #915a52;
+  --jade-200: #dfcfcb; --jade-100: #efe5e2; --jade-50: #f8f2f0;
+  --gold-800: #664912; --gold-700: #805c18; --gold-600: #9c7222; --gold-500: #c09138; --gold-300: #e2c27b; --gold-200: #f1dfb3; --gold-100: #faf3e0;
+  --son-700: #7d1c20; --son-600: #9b2226; --son-100: #fae7e6;
+  --cream: #f7f4ef; --paper: #ffffff; --ink: #241b19; --ink-2: #463734; --muted: #685854; --line: #e2dad3; --line-2: #cec2b8;
+  --shadow-1: 0 1px 2px rgba(58, 35, 33, .08), 0 4px 14px rgba(58, 35, 33, .06);
+  --shadow-2: 0 10px 30px rgba(58, 35, 33, .18);
+  /* Hoa văn tường gạch tư liệu kết hợp điểm sao vàng tinh giản */
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='48' viewBox='0 0 64 48'%3E%3Cpath d='M0 24h64M32 0v24M0 48h64M0 24v24M64 24v24' fill='none' stroke='%23633934' stroke-opacity='.12' stroke-width='1'/%3E%3Ccircle cx='32' cy='24' r='2.2' fill='%23C09138' fill-opacity='.24'/%3E%3Ccircle cx='16' cy='12' r='1.1' fill='%239B2226' fill-opacity='.16'/%3E%3Ccircle cx='48' cy='36' r='1.1' fill='%239B2226' fill-opacity='.16'/%3E%3C/svg%3E");
+}
+html[data-theme="tan-hiep-memorial"] body { background: #e6dfd8 var(--pattern); }
+html[data-theme="tan-hiep-memorial"] .hero { background: #3a2321 var(--pattern); border-bottom-color: var(--gold-500); }
+html[data-theme="tan-hiep-memorial"] .hero__shade {
+  background:
+    radial-gradient(circle at 18% 22%, rgba(192, 145, 56, .20), transparent 42%),
+    linear-gradient(180deg, rgba(58, 35, 33, .54) 0%, rgba(58, 35, 33, .14) 30%, rgba(58, 35, 33, .62) 64%, rgba(38, 25, 24, .96) 100%);
+}
+html[data-theme="tan-hiep-memorial"] .hero__inner {
+  margin: 20px;
+  padding: 96px 20px 38px;
+  border: 1px solid rgba(226, 194, 123, .46);
+}
+html[data-theme="tan-hiep-memorial"] .hero__credit { right: 32px; bottom: 30px; }
+html[data-theme="tan-hiep-memorial"] .admin {
+  border-top: 4px solid var(--son-600);
+  background-image: linear-gradient(90deg, #9b2226 0%, #c09138 60%, #633934 100%);
+  background-size: 100% 3px;
+  background-repeat: no-repeat;
+  background-position: top left;
+}
+html[data-theme="tan-hiep-memorial"] .block__title::before {
+  background: linear-gradient(180deg, #9b2226, #c09138 78%);
+}
+html[data-theme="tan-hiep-memorial"] .tabs { background: rgba(247, 244, 239, .96); }
+html[data-theme="tan-hiep-memorial"] .footer { background: #261918; background-image: var(--pattern); border-top-color: var(--gold-500); }
+html[data-theme="tan-hiep-memorial"] .gallery-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+html[data-theme="tan-hiep-memorial"] .gal__item[hidden] { display: none; }
+@media (min-width: 768px) {
+  html[data-theme="tan-hiep-memorial"] .app {
+    border: 1px solid rgba(99, 57, 52, .28);
+    box-shadow: 0 14px 36px rgba(38, 25, 24, .18), 0 0 0 3px rgba(192, 145, 56, .14);
+  }
+}

@@ -1116,104 +1116,233 @@
   },
   "gallery": [
     {
-      "id": "IMG-REQ-01",
-      "category": "Ảnh từng công trình",
-      "title": "Ảnh Cổng chính Di tích lịch sử Nhà lao Tân Hiệp (mặt tiền đường Nguyễn Ái Quốc)",
-      "description": "Cần chụp thực địa hoặc xin cấp phép ảnh có bản quyền rõ ràng mặt trước cổng khu di tích Nhà lao Tân Hiệp tại phường Tam Hiệp, thành phố Đồng Nai.",
+      "id": "IMG-01",
+      "category": "Ảnh toàn cảnh",
+      "title": "Toàn cảnh chính diện Di tích Nhà lao Tân Hiệp nhìn từ trên cao",
+      "description": "Di tích lịch sử quốc gia Nhà lao Tân Hiệp (đường Nguyễn Ái Quốc, phường Tam Hiệp, thành phố Đồng Nai) nhìn từ trên cao, thể hiện rõ cổng chính với hai vọng gác, Đài tưởng niệm cuộc nổi dậy phá khám 02/12/1956, Nhà trưng bày 2 tầng và khu vực Miếu thờ liệt sĩ bên phải.",
       "related_architecture_ids": [
-        "ARCH-01"
+        "ARCH-01",
+        "ARCH-03",
+        "ARCH-04",
+        "ARCH-05"
       ],
-      "image_content": "Toàn cảnh cổng chính khu di tích, bảng tên Di tích lịch sử cấp Quốc gia và lối dẫn vào sân tưởng niệm.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "resolution": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Kiểm tra Wikimedia Commons hiện chưa có ảnh xác thực riêng của Nhà lao Tân Hiệp; cần học sinh chụp thực địa hoặc liên hệ Bảo tàng Đồng Nai cấp ảnh bản quyền.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "image_content": "Toàn cảnh chính diện khuôn viên Di tích Nhà lao Tân Hiệp từ trên cao gồm cổng chính, sân hành lễ, Đài tưởng niệm, Nhà trưng bày 2 tầng và Miếu thờ liệt sĩ.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202612/original/adfd_18074201_20115201.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/anh-xuc-dong-cuoc-hoi-ngo-sau-70-nam-cua-cac-cuu-tu-nha-lao-tan-hiep-189121.html",
+      "author": "Công Nghĩa",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2000x1333",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Báo Đồng Nai (tác giả Công Nghĩa), phục vụ mục đích học tập, giáo dục truyền thống tại dự án Di sản số và văn hóa số.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-16"
+      ]
     },
     {
-      "id": "IMG-REQ-02",
-      "category": "Ảnh từng công trình",
-      "title": "Ảnh khu trại giam, nền móng phòng giam và vọng gác / hàng rào phục dựng",
-      "description": "Cần bổ sung ảnh chụp thực địa các dấu tích nền móng trại giam gốc, mô hình vọng gác (lô cốt) và hàng rào kẽm gai trong khuôn viên di tích.",
+      "id": "IMG-02",
+      "category": "Ảnh toàn cảnh",
+      "title": "Quang cảnh Di tích quốc gia Nhà lao Tân Hiệp và không gian công viên xung quanh",
+      "description": "Quang cảnh Di tích Nhà lao Tân Hiệp nhìn từ trên cao theo góc chếch, bao quát toàn bộ khuôn viên di tích dọc tuyến đường Nguyễn Ái Quốc và không gian công viên cây xanh liền kề tại phường Tam Hiệp, thành phố Đồng Nai.",
       "related_architecture_ids": [
+        "ARCH-01",
         "ARCH-02"
       ],
-      "image_content": "Dấu tích nền móng trại giam cũ, vọng gác quan sát và hàng rào dây thép gai mô phỏng.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "resolution": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Chụp ảnh trực tiếp tại khu chứng tích ngoài trời; tuyệt đối không lấy nhầm ảnh từ Category:Bien Hoa prisoner of war camp (1968–1973) trên Wikimedia Commons vì đó là trại tù binh khác.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "image_content": "Toàn cảnh khuôn viên di tích Nhà lao Tân Hiệp và dải công viên cây xanh dọc tuyến đường Nguyễn Ái Quốc.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202607/medium/ahd_20260722163536_20260722180825.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/anh-thang-bay-ve-o-di-tich-quoc-gia-nha-lao-tan-hiep-73055.html",
+      "author": "Công Nghĩa",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1024x682",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh tư liệu báo chí Báo Đồng Nai (tác giả Công Nghĩa), ghi rõ nguồn và tác giả khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-17"
+      ]
     },
     {
-      "id": "IMG-REQ-03",
+      "id": "IMG-03",
       "category": "Ảnh từng công trình",
-      "title": "Ảnh Đài tưởng niệm phá khám 02/12/1956 và Miếu thờ 22 liệt sĩ",
-      "description": "Cần chụp ảnh toàn cảnh Đài tưởng niệm giữa sân hành lễ và ngoại cảnh Miếu thờ liệt sĩ rộng 20 m².",
+      "title": "Đài tưởng niệm cuộc nổi dậy phá Nhà lao Tân Hiệp ngày 02/12/1956",
+      "description": "Cận cảnh phần biểu tượng ngôi sao và xiềng xích đứt gãy của Đài tưởng niệm cuộc nổi dậy phá Nhà lao Tân Hiệp - Biên Hòa ngày 02/12/1956, phía sau là mặt tiền Nhà trưng bày 2 tầng với hai mảng phù điêu lịch sử.",
       "related_architecture_ids": [
         "ARCH-03",
+        "ARCH-05"
+      ],
+      "image_content": "Biểu tượng ngôi sao và xiềng xích đứt gãy trên đỉnh Đài tưởng niệm phá khám 02/12/1956 cùng mặt tiền Nhà trưng bày 2 tầng.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202607/medium/z_18_20260722163659_20260722181004.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/anh-thang-bay-ve-o-di-tich-quoc-gia-nha-lao-tan-hiep-73055.html",
+      "author": "Công Nghĩa",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1024x576",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh tư liệu báo chí Báo Đồng Nai (tác giả Công Nghĩa), ghi rõ nguồn và tác giả khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-17"
+      ]
+    },
+    {
+      "id": "IMG-04",
+      "category": "Ảnh từng công trình",
+      "title": "Toàn khối Đài tưởng niệm và Nhà trưng bày 2 tầng tại Di tích Nhà lao Tân Hiệp",
+      "description": "Góc nhìn từ sân hành lễ thể hiện phần bệ phù điêu đất nung khắc họa khí thế phá xiềng xích của các chiến sĩ tù chính trị, phía trên là biểu tượng ngôi sao và phía sau là Nhà trưng bày 2 tầng khi học sinh đến tham quan.",
+      "related_architecture_ids": [
+        "ARCH-03",
+        "ARCH-05"
+      ],
+      "image_content": "Toàn khối Đài tưởng niệm với bệ phù điêu đất nung và Nhà trưng bày 2 tầng trong giờ tham quan của học sinh.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202611/original/nha_lao1_21301527.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/nha-lao-tan-hiep-dau-son-tu-cuoc-pha-kham-lich-su-183201.html",
+      "author": null,
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2000x1334",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Báo Đồng Nai, ghi rõ nguồn bài viết khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-18"
+      ]
+    },
+    {
+      "id": "IMG-05",
+      "category": "Ảnh từng công trình",
+      "title": "Cổng chính và dãy công trình phía trước Di tích Nhà lao Tân Hiệp",
+      "description": "Cổng chính Di tích Nhà lao Tân Hiệp cùng hai dãy nhà gác phía trước hướng ra đường Nguyễn Ái Quốc trong dịp lễ tưởng niệm, tri ân ngày 02/12/2025.",
+      "related_architecture_ids": [
+        "ARCH-01",
+        "ARCH-02"
+      ],
+      "image_content": "Mặt tiền cổng chính di tích và hệ thống vọng gác hướng ra đường Nguyễn Ái Quốc.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202512/medium/2_20251202171929.jpg?width=1800",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/cuoc-noi-day-pha-kham-tan-hiep-noi-thu-lua-ban-linh-y-chi-30456.html",
+      "author": null,
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1024x682",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh tư liệu báo chí Báo Đồng Nai, ghi rõ nguồn bài viết khi sử dụng.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-19"
+      ]
+    },
+    {
+      "id": "IMG-06",
+      "category": "Ảnh từng công trình",
+      "title": "Không gian bên trong Miếu thờ các chiến sĩ cộng sản hy sinh tại Nhà lao Tân Hiệp",
+      "description": "Các đại biểu và cựu tù chính trị dâng hương tại Miếu thờ các chiến sĩ hy sinh ở Nhà lao Tân Hiệp, nổi bật với bảng Tổ quốc ghi công ghi danh các anh hùng liệt sĩ và đôi liễn 'Sống vĩ đại - Chết vinh quang'.",
+      "related_architecture_ids": [
         "ARCH-04"
       ],
-      "image_content": "Đài tưởng niệm cuộc nổi dậy phá khám Tân Hiệp 02/12/1956 và khu vực Miếu thờ 22 liệt sĩ.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "resolution": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Chụp ảnh trang nghiêm từ lối đi cho phép; xin phép Ban quản lý nếu chụp bên trong khu vực hương án và bia đá liệt sĩ.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "image_content": "Hương án, bảng Tổ quốc ghi công và đôi liễn tưởng niệm bên trong Miếu thờ 22 liệt sĩ tại Di tích Nhà lao Tân Hiệp.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202612/original/a_9_18031701_20143101.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/anh-xuc-dong-cuoc-hoi-ngo-sau-70-nam-cua-cac-cuu-tu-nha-lao-tan-hiep-189121.html",
+      "author": "Công Nghĩa",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2000x1333",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Báo Đồng Nai (tác giả Công Nghĩa), thể hiện không gian trang nghiêm bên trong Miếu thờ liệt sĩ.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-16"
+      ]
     },
     {
-      "id": "IMG-REQ-04",
-      "category": "Ảnh hiện vật",
-      "title": "Ảnh Nhà trưng bày 2 tầng và Nhà sinh hoạt truyền thống",
-      "description": "Cần ảnh mặt ngoài Nhà trưng bày 2 tầng (430 m²), Nhà sinh hoạt truyền thống (240 m²) và ảnh hiện vật tiêu biểu được phép công bố.",
+      "id": "IMG-07",
+      "category": "Ảnh từng công trình",
+      "title": "Bức phù điêu lớn bên trong Nhà trưng bày Di tích Nhà lao Tân Hiệp",
+      "description": "Học sinh thành phố Đồng Nai nghe thuyết minh bên bức phù điêu cỡ lớn tái hiện cuộc nổi dậy phá khám Nhà lao Tân Hiệp bên trong Nhà trưng bày 2 tầng của di tích.",
       "related_architecture_ids": [
-        "ARCH-05",
-        "ARCH-06"
+        "ARCH-05"
       ],
-      "image_content": "Kiến trúc Nhà trưng bày 2 tầng, Nhà họp mặt truyền thống và không gian trưng bày tư liệu bên trong.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "resolution": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Xin phép Ban quản lý/Bảo tàng Đồng Nai trước khi chụp ảnh chi tiết hiện vật trong tủ kính Nhà trưng bày.",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "image_content": "Không gian bên trong Nhà trưng bày di tích với bức phù điêu tái hiện cuộc phá khám 02/12/1956.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202611/original/4_22074230.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/bao-ton-va-phat-huy-di-tich-nha-lao-tan-hiep-185280.html",
+      "author": "ĐVCC",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "2000x1333",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh độ phân giải cao từ Báo Đồng Nai (nguồn ĐVCC), ghi rõ nguồn khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-20"
+      ]
     },
     {
-      "id": "IMG-REQ-05",
+      "id": "IMG-08",
+      "category": "Ảnh hiện vật",
+      "title": "Hiện vật xiềng xích giam giữ tù nhân trưng bày tại Nhà lao Tân Hiệp",
+      "description": "Ông Nguyễn Hồng Trung (con trai cựu tù Nguyễn Văn Bổ) giới thiệu với các em học sinh những hiện vật xiềng xích bằng sắt từng được sử dụng để giam giữ các chiến sĩ yêu nước tại Nhà lao Tân Hiệp.",
+      "related_architecture_ids": [
+        "ARCH-05"
+      ],
+      "image_content": "Hiện vật xiềng xích bằng sắt được bảo quản và trưng bày trong phòng trưng bày Di tích Nhà lao Tân Hiệp.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202607/medium/2h6a1042_20260722170156_20260722181040.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/anh-thang-bay-ve-o-di-tich-quoc-gia-nha-lao-tan-hiep-73055.html",
+      "author": "Công Nghĩa",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1024x683",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh tư liệu báo chí Báo Đồng Nai (tác giả Công Nghĩa), minh họa hiện vật lịch sử tại Nhà trưng bày.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-17"
+      ]
+    },
+    {
+      "id": "IMG-09",
       "category": "Ảnh tư liệu lịch sử",
-      "title": "Tư liệu ảnh lịch sử Nhà lao Tân Hiệp giai đoạn 1955–1975",
-      "description": "Cần sưu tầm ảnh tư liệu gốc thời kỳ 1955–1975 và cuộc phá khám 02/12/1956 từ nguồn lưu trữ chính thức của Bảo tàng Đồng Nai hoặc Thư viện tỉnh.",
-      "related_architecture_ids": [],
-      "image_content": "Ảnh tư liệu lịch sử gốc về 'Trung tâm Huấn chính Biên Hòa' và chân dung các nhân vật tiêu biểu như Nguyễn Trọng Tâm, Dương Tử Giang.",
-      "url": null,
-      "source_name": null,
-      "source_url": null,
-      "author": null,
-      "license": null,
-      "resolution": null,
-      "accessed_date": null,
-      "usage_notes": "image_required — Cần trích nguồn lưu trữ chính thức từ Bảo tàng Đồng Nai; không dùng ảnh minh họa từ các nhà lao khác (Côn Đảo, Phú Quốc hay Trại tù binh Biên Hòa).",
-      "verification_status": "field_verification_required",
-      "source_ids": []
+      "title": "Sơ đồ Nhà lao Tân Hiệp trước ngày 02/12/1956 tại phòng trưng bày",
+      "description": "Giáo viên và học sinh tìm hiểu tấm 'Sơ đồ Nhà lao Tân Hiệp (Trước ngày 02/12/1956)' thể hiện vị trí Quốc lộ 1, hệ thống lô cốt canh gác và các phân khu trại giam (Trại D, E, G) tại Nhà trưng bày di tích.",
+      "related_architecture_ids": [
+        "ARCH-02",
+        "ARCH-05"
+      ],
+      "image_content": "Bảng sơ đồ mặt bằng các khu trại giam và vọng gác Nhà lao Tân Hiệp trước cuộc nổi dậy phá khám 02/12/1956.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202607/medium/8_20260722164731_20260722181053.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/anh-thang-bay-ve-o-di-tich-quoc-gia-nha-lao-tan-hiep-73055.html",
+      "author": "Công Nghĩa",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1024x682",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh tư liệu báo chí Báo Đồng Nai (tác giả Công Nghĩa), giúp người xem hình dung bố cục Nhà lao Tân Hiệp trước 02/12/1956.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-17"
+      ]
+    },
+    {
+      "id": "IMG-10",
+      "category": "Ảnh tư liệu lịch sử",
+      "title": "Ảnh tư liệu khu biệt giam và hàng rào kẽm gai Nhà tù Tân Hiệp trưng bày tại di tích",
+      "description": "Học sinh xem bức ảnh tư liệu lịch sử được trưng bày tại di tích với chú thích về khu biệt giam các tù chính trị tại Nhà tù Tân Hiệp cùng hệ thống hàng rào dây thép gai bùng nhùng và chòi gác.",
+      "related_architecture_ids": [
+        "ARCH-02",
+        "ARCH-05"
+      ],
+      "image_content": "Ảnh tư liệu lịch sử về khu biệt giam, hàng rào dây thép gai và chòi gác Nhà lao Tân Hiệp trưng bày trong phòng tư liệu.",
+      "url": "https://media.baodongnai.com.vn/upload/image/202607/medium/z_8_20260722164856_20260722181116.jpg",
+      "source_name": "Báo Đồng Nai",
+      "source_url": "https://baodongnai.com.vn/anh-thang-bay-ve-o-di-tich-quoc-gia-nha-lao-tan-hiep-73055.html",
+      "author": "Công Nghĩa",
+      "license": "Tư liệu báo chí Báo Đồng Nai (baodongnai.com.vn) / ghi nguồn khi sử dụng",
+      "resolution": "1024x682",
+      "accessed_date": "2026-12-06",
+      "usage_notes": "Ảnh tư liệu báo chí Báo Đồng Nai (tác giả Công Nghĩa), ghi rõ nguồn khi sử dụng cho mục đích giáo dục.",
+      "verification_status": "verified",
+      "source_ids": [
+        "SRC-17"
+      ]
     }
   ],
   "quiz": {
@@ -1869,6 +1998,86 @@
       ],
       "reliability_level": "high",
       "notes": "Bằng chứng thực tiễn trực tiếp sau ngày 01/07/2025."
+    },
+    {
+      "source_id": "SRC-16",
+      "title": "Ảnh: Xúc động cuộc hội ngộ sau 70 năm của các cựu tù Nhà lao Tân Hiệp",
+      "author_or_agency": "Báo Đồng Nai — Công Nghĩa",
+      "source_type": "Báo chí chính thống địa phương",
+      "url": "https://baodongnai.com.vn/anh-xuc-dong-cuoc-hoi-ngo-sau-70-nam-cua-cac-cuu-tu-nha-lao-tan-hiep-189121.html",
+      "url_note": "Phóng sự ảnh kỷ niệm 70 năm cuộc nổi dậy phá khám Nhà lao Tân Hiệp trên Báo Đồng Nai.",
+      "published_date": "2026-12",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh toàn cảnh chính diện Di tích Nhà lao Tân Hiệp từ trên cao (IMG-01)",
+        "Ảnh không gian bên trong Miếu thờ các chiến sĩ hy sinh tại Nhà lao Tân Hiệp (IMG-06)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Đồng Nai (baodongnai.com.vn)."
+    },
+    {
+      "source_id": "SRC-17",
+      "title": "Ảnh: Tháng Bảy về ở Di tích quốc gia Nhà lao Tân Hiệp",
+      "author_or_agency": "Báo Đồng Nai — Công Nghĩa",
+      "source_type": "Báo chí chính thống địa phương",
+      "url": "https://baodongnai.com.vn/anh-thang-bay-ve-o-di-tich-quoc-gia-nha-lao-tan-hiep-73055.html",
+      "url_note": "Phóng sự ảnh về không gian di tích, hiện vật và tư liệu trưng bày tại Di tích quốc gia Nhà lao Tân Hiệp.",
+      "published_date": "2026-07",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh quang cảnh di tích và công viên xung quanh (IMG-02)",
+        "Ảnh cận cảnh Đài tưởng niệm phá khám 02/12/1956 (IMG-03)",
+        "Ảnh hiện vật xiềng xích trưng bày (IMG-08)",
+        "Ảnh sơ đồ Nhà lao Tân Hiệp trước 02/12/1956 (IMG-09)",
+        "Ảnh tư liệu khu biệt giam và hàng rào kẽm gai (IMG-10)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Đồng Nai (baodongnai.com.vn)."
+    },
+    {
+      "source_id": "SRC-18",
+      "title": "Nhà lao Tân Hiệp: Dấu son từ cuộc phá khám lịch sử",
+      "author_or_agency": "Báo Đồng Nai (baodongnai.com.vn)",
+      "source_type": "Báo chí chính thống địa phương",
+      "url": "https://baodongnai.com.vn/nha-lao-tan-hiep-dau-son-tu-cuoc-pha-kham-lich-su-183201.html",
+      "url_note": "Bài viết và ảnh về Đài tưởng niệm và Nhà trưng bày 2 tầng tại Di tích Nhà lao Tân Hiệp.",
+      "published_date": "2026-11",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh toàn khối Đài tưởng niệm và Nhà trưng bày 2 tầng khi học sinh đến tham quan (IMG-04)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Đồng Nai (baodongnai.com.vn)."
+    },
+    {
+      "source_id": "SRC-19",
+      "title": "Cuộc nổi dậy phá khám Tân Hiệp: Nơi thử lửa bản lĩnh, ý chí",
+      "author_or_agency": "Báo Đồng Nai (baodongnai.com.vn)",
+      "source_type": "Báo chí chính thống địa phương",
+      "url": "https://baodongnai.com.vn/cuoc-noi-day-pha-kham-tan-hiep-noi-thu-lua-ban-linh-y-chi-30456.html",
+      "url_note": "Bài viết và ảnh cổng chính Di tích Nhà lao Tân Hiệp dịp lễ tưởng niệm 02/12/2025.",
+      "published_date": "2025-12",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh cổng chính và dãy công trình phía trước Di tích Nhà lao Tân Hiệp (IMG-05)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Đồng Nai (baodongnai.com.vn)."
+    },
+    {
+      "source_id": "SRC-20",
+      "title": "Bảo tồn và phát huy Di tích Nhà lao Tân Hiệp",
+      "author_or_agency": "Báo Đồng Nai (baodongnai.com.vn)",
+      "source_type": "Báo chí chính thống địa phương",
+      "url": "https://baodongnai.com.vn/bao-ton-va-phat-huy-di-tich-nha-lao-tan-hiep-185280.html",
+      "url_note": "Bài viết về công tác bảo tồn và giáo dục truyền thống tại Nhà trưng bày Di tích Nhà lao Tân Hiệp.",
+      "published_date": "2026-11",
+      "accessed_date": "2026-12-06",
+      "supported_claims": [
+        "Ảnh bức phù điêu lớn bên trong Nhà trưng bày Di tích Nhà lao Tân Hiệp (IMG-07)"
+      ],
+      "reliability_level": "high",
+      "notes": "Nguồn ảnh chính thức từ Báo Đồng Nai (baodongnai.com.vn)."
     }
   ],
   "research_notes": {
@@ -1914,9 +2123,9 @@
   "field_verification_checklist": [
     {
       "id": "FVC-01",
-      "priority": "high",
-      "target": "Chụp ảnh bản quyền tại thực địa cho toàn bộ 5 mục image_required",
-      "action": "Chụp ảnh Cổng chính trên đường Nguyễn Ái Quốc, khu dấu tích nền móng – vọng gác, Đài tưởng niệm 02/12/1956, Miếu thờ 22 liệt sĩ, Nhà trưng bày 2 tầng và Nhà sinh hoạt truyền thống; liên hệ Bảo tàng Đồng Nai xin ảnh tư liệu gốc 1955–1975."
+      "priority": "medium",
+      "target": "Bổ sung ảnh tự chụp thực địa (nếu cần) bên cạnh 10 ảnh báo chí đã tích hợp",
+      "action": "Đã tích hợp 10 ảnh xác thực từ Báo Đồng Nai (IMG-01 đến IMG-10). Khi khảo sát thực địa, nhóm học sinh có thể chụp bổ sung góc ảnh Nhà sinh hoạt truyền thống, khu nền móng trại giam gốc hoặc thay thế bằng ảnh tự chụp của nhóm."
     },
     {
       "id": "FVC-02",
