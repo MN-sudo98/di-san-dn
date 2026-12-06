@@ -156,8 +156,7 @@
     journeyView: 'journey',
     audio: { items: [], cur: 0, variant: 'full', chunks: [] },
     gallery: [], lbIndex: 0,
-    quiz: { level: 'all', progress: {}, notes: {}, badge: false },
-    fvc: {}
+    quiz: { level: 'all', progress: {}, notes: {}, badge: false }
   };
 
   function loadData() {
@@ -1447,31 +1446,10 @@
       '</div></details>';
   }
 
-  function checklistHtml(d) {
-    var items = arr(d.field_verification_checklist);
-    if (!items.length) return '';
-    var PR = { high: 'Ưu tiên cao', medium: 'Ưu tiên vừa', low: 'Ưu tiên thấp' };
-    return '<details class="acc"><summary><span>Danh mục cần xác minh thực địa</span><span class="count" id="fvcCount"></span></summary><div class="acc__body"><p class="muted small">Dùng khi đi khảo sát tại di tích. Tick các mục em đã kiểm tra xong (lưu trên thiết bị này).</p>' +
-      '<ul class="fvc">' + items.map(function (c) {
-        var done = !!state.fvc[c.id];
-        return '<li class="fvc__item' + (done ? ' is-done' : '') + '"><label><input type="checkbox" data-fvc="' + esc(c.id) + '"' + (done ? ' checked' : '') + '><span class="fvc__box" aria-hidden="true"></span>' +
-          '<span class="fvc__txt"><span class="fvc__top"><span class="fvc__id">' + esc(c.id) + '</span><span class="prio prio--' + esc(c.priority) + '">' + esc(PR[c.priority] || c.priority) + '</span>' + vBadge('field_verification_required', 'vb--sm') + '</span>' +
-          '<strong>' + esc(c.target) + '</strong><span>' + esc(c.action) + '</span></span></label></li>';
-      }).join('') + '</ul></div></details>';
-  }
-  function updateFvcCount() {
-    var el = $('#fvcCount');
-    if (!el) return;
-    var items = arr(state.data.field_verification_checklist), n = items.filter(function (c) { return state.fvc[c.id]; }).length;
-    el.textContent = n + '/' + items.length;
-  }
-
   function renderInfo(d) {
-    state.fvc = store('heritage-fvc:' + state.id) || {};
     $('#panel-info').innerHTML = (isMountain() ? etiquetteHtml(d) : infoHtml(d) + etiquetteHtml(d)) + (isMountain() ? infoHtml(d) : '') + legendHtml(d) +
       '<section class="block"><h2 class="block__title">Minh bạch nguồn & kiểm chứng</h2>' + (isMemorial() ? '<p class="note note--warn">Một số nguồn pháp lý chỉ dẫn tới trang chủ, chưa phải văn bản gốc; cần đối chiếu độc lập. Câu Q-12 ghi 1,6 m, trong khi phần mô tả ghi 1,6 m²; cần xác minh đơn vị và bối cảnh thực địa.</p>' : '') + '<div class="acc-group">' +
-      sourcesHtml(d) + researchHtml(d) + checklistHtml(d) + '</div></section>';
-    updateFvcCount();
+      sourcesHtml(d) + researchHtml(d) + '</div></section>';
   }
 
   function renderFooter(d) {
@@ -1688,16 +1666,6 @@
       onInput._t = setTimeout(saveQuiz, 400);
     }
   }
-  function onChange(e) {
-    var t = e.target;
-    if (t && t.hasAttribute && t.hasAttribute('data-fvc')) {
-      state.fvc[t.getAttribute('data-fvc')] = t.checked;
-      store('heritage-fvc:' + state.id, state.fvc);
-      var li = t.closest('.fvc__item');
-      if (li) li.classList.toggle('is-done', t.checked);
-      updateFvcCount();
-    }
-  }
 
   function onKey(e) {
     var t = e.target;
@@ -1773,7 +1741,6 @@
 
   document.addEventListener('click', onClick);
   document.addEventListener('input', onInput);
-  document.addEventListener('change', onChange);
   document.addEventListener('keydown', onKey);
   document.addEventListener('error', onImgError, true);
   window.addEventListener('hashchange', function () {

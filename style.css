@@ -564,22 +564,6 @@ details > summary::-webkit-details-marker { display: none; }
 .conflict { padding: 10px 0; border-bottom: 1px dashed var(--line-2); font-size: .9rem; }
 .conflict:last-of-type { border: 0; }
 .conflict h4 { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; font-size: .94rem; color: var(--jade-900); margin-bottom: 4px; }
-.fvc { display: grid; gap: 8px; margin-top: 10px; }
-.fvc__item label { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--cream); cursor: pointer; font-size: .86rem; }
-.fvc__item input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.fvc__box { flex: none; width: 24px; height: 24px; border-radius: 7px; border: 2px solid var(--jade-600); background: #fff; margin-top: 2px; display: grid; place-items: center; }
-.fvc__item input:checked + .fvc__box { background: var(--jade-600); }
-.fvc__item input:checked + .fvc__box::after { content: "✓"; color: #fff; font-weight: 700; font-size: .85rem; }
-.fvc__item input:focus-visible + .fvc__box { outline: 3px solid var(--gold-500); outline-offset: 2px; }
-.fvc__item.is-done label { background: var(--jade-50); }
-.fvc__item.is-done .fvc__txt strong { text-decoration: line-through; color: var(--muted); }
-.fvc__txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-.fvc__top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.fvc__id { font-size: .66rem; font-weight: 700; color: var(--muted); }
-.prio { font-size: .66rem; font-weight: 700; padding: 0 7px; border-radius: 99px; }
-.prio--high { background: var(--son-100); color: var(--son-600); }
-.prio--medium { background: var(--gold-100); color: var(--gold-800); }
-.prio--low { background: var(--jade-100); color: var(--jade-800); }
 
 .footer { text-align: center; padding: 26px 20px 20px; background: var(--jade-900); background-image: var(--pattern); color: rgba(255, 255, 255, .85); font-size: .86rem; display: grid; gap: 6px; border-top: 4px solid var(--gold-500); }
 @media (min-width: 768px) { .footer { border-radius: 0 0 22px 22px; } }
